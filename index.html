@@ -3,50 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>SUZUKI 王牌銷售顧問實戰模擬 Pro（30題完整版 · 每題限時33秒）</title>
+  <title>SUZUKI 王牌銷售顧問實戰模擬 Pro（30題完整版）</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
-
-    :root {
-      --suzuki-navy: #003366;
-      --suzuki-dark: #0A2540;
-      --suzuki-red: #E60012;
-      --suzuki-red-dark: #B8000E;
-    }
-
     body {
       font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
       background-color: #F1F5F9;
       color: #0F172A;
       -webkit-tap-highlight-color: transparent;
     }
-
     @keyframes fadeSlideUp {
-      from { opacity: 0; transform: translateY(10px); }
+      from { opacity: 0; transform: translateY(8px); }
       to { opacity: 1; transform: translateY(0); }
     }
-
-    .animate-in {
-      animation: fadeSlideUp 0.28s ease-out forwards;
-    }
-
+    .animate-in { animation: fadeSlideUp 0.25s ease-out forwards; }
     @keyframes pulseRed {
       0%, 100% { background-color: #DC2626; }
       50% { background-color: #991B1B; }
     }
-
-    .timer-urgent {
-      animation: pulseRed 0.45s infinite;
-    }
-
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
-    }
+    .timer-urgent { animation: pulseRed 0.45s infinite; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -66,15 +44,15 @@
             <span class="font-black text-base sm:text-lg tracking-wide">SUZUKI</span>
             <span class="bg-[#E60012] text-white text-[10px] font-extrabold px-1.5 py-0.5 rounded">PRO 30題版</span>
           </div>
-          <p class="text-[11px] text-slate-300 truncate">SSI 神秘客 33秒實戰 × 60+ 變體防猜題訓練</p>
+          <p class="text-[11px] text-slate-300 truncate">SSI 神秘客 33秒實戰 × 等長防猜題訓練</p>
         </div>
       </div>
 
       <div class="flex items-center gap-1.5 shrink-0">
-        <button onclick="openModal('ssi')" class="bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg transition active:scale-95">
+        <button onclick="openDrawer('ssi')" class="bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg transition active:scale-95">
           📋 SSI寶典
         </button>
-        <button onclick="openModal('spec')" class="bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg transition active:scale-95">
+        <button onclick="openDrawer('spec')" class="bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-bold px-2.5 py-1.5 rounded-lg transition active:scale-95">
           🚗 6大車系
         </button>
         <button id="muteBtn" onclick="toggleMute()" title="切換音效" class="w-8 h-8 bg-white/15 hover:bg-white/25 border border-white/25 rounded-lg flex items-center justify-center text-sm transition active:scale-95">
@@ -92,17 +70,17 @@
         <div class="bg-gradient-to-br from-[#003366] via-[#0A2540] to-[#002244] text-white p-5 sm:p-7">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
             <span class="inline-block bg-[#E60012] text-white text-xs font-extrabold px-3 py-1 rounded-full">
-              SSI 神秘客 1-1～5-4 × 33秒限時反應
+              SSI 神秘客 1-1～5-4 × 33.0秒限時反應
             </span>
             <span id="unlockBadge" class="inline-block bg-white/15 border border-white/25 text-amber-300 text-xs font-bold px-3 py-1 rounded-full">
               題庫解鎖進度：0 / 60 變體
             </span>
           </div>
           <h1 class="text-xl sm:text-2xl font-black leading-snug mb-2">
-            SUZUKI 王牌銷售顧問實戰模擬 Pro（30題完整版 · 限時33秒）
+            SUZUKI 王牌銷售顧問實戰模擬 Pro（30題完整版）
           </h1>
           <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-            完整還原 <strong>迎賓接待 → 產品展示 → 產品體驗 → 商談促進 → 送客致意</strong> 30 個稽核細項！內建 <strong>60 組多版本情境變體</strong>、<strong>智慧防重複抽題引擎</strong>與<strong>每題 33.0 秒即時倒數</strong>，杜絕背答案猜題，鍛鍊展間真實反射力！
+            完整涵蓋 <strong>迎賓接待 → 產品展示 → 產品體驗 → 商談促進 → 送客致意</strong> 30 個稽核細項！三選一選項全面採用<strong>等長細節擬真設計（約 68～75 字）</strong>，無法靠字數猜答案，真正考驗對規配數據與 SSI 天條的掌握度！
           </p>
           <div class="flex flex-wrap gap-1.5 mt-3.5">
             <span class="bg-white/10 border border-white/20 text-[11px] font-bold px-2.5 py-0.5 rounded-md">SWIFT</span>
@@ -128,7 +106,7 @@
             </div>
           </div>
 
-          <!-- 33秒限時與 SSI 5秒黃金線說明 -->
+          <!-- 33秒限時與防猜題規則說明 -->
           <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-xs space-y-2">
             <div class="font-black text-[#003366] flex items-center justify-between">
               <span>⏱️ 實戰計時與雙指標評核規則</span>
@@ -139,38 +117,35 @@
             <div class="flex flex-wrap gap-1.5">
               <span class="bg-rose-50 text-rose-700 border border-rose-200 px-2 py-0.5 rounded font-bold">🚨 每題限時 33.0 秒</span>
               <span class="bg-amber-50 text-amber-800 border border-amber-200 px-2 py-0.5 rounded font-bold">⚡ 第1題 5.0秒黃金迎賓線</span>
-              <span class="bg-sky-50 text-sky-800 border border-sky-200 px-2 py-0.5 rounded font-bold">🔄 60變體防重複抽題</span>
+              <span class="bg-purple-50 text-purple-800 border border-purple-200 px-2 py-0.5 rounded font-bold">🎯 三選項等長擬真防猜題</span>
               <span class="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded font-bold">❤️ 初始3心／最高5心</span>
             </div>
           </div>
 
-          <!-- 主模式按鈕 -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <button onclick="startGame('full30')" class="bg-gradient-to-br from-[#003366] to-[#0A2540] hover:opacity-95 text-white rounded-xl p-4 text-left shadow-md transition active:scale-[0.98]">
-              <div class="text-base font-black">🏆 完整 SSI 神秘客實戰考核 (30題)</div>
-              <div class="text-xs text-slate-200 mt-1">嚴格依序演練 1-1 迎賓到 5-4 送客＋五大精神完整評分</div>
-            </button>
-            <button onclick="startGame('quick10')" class="bg-gradient-to-br from-[#E60012] to-[#B8000E] hover:opacity-95 text-white rounded-xl p-4 text-left shadow-md transition active:scale-[0.98]">
-              <div class="text-base font-black">⚡ 早會極速隨機抽考 (10題)</div>
-              <div class="text-xs text-rose-100 mt-1">橫跨五大階段與六大車系精選抽測・適合每日晨會 PK</div>
-            </button>
-          </div>
+          <!-- 主模式按鈕：30題完整實戰考核 -->
+          <button onclick="startGame('full30')" class="w-full bg-gradient-to-r from-[#003366] via-[#0A2540] to-[#003366] hover:opacity-95 text-white rounded-2xl p-4 sm:p-5 text-left shadow-md transition active:scale-[0.99] flex items-center justify-between gap-3">
+            <div>
+              <div class="text-base sm:text-lg font-black">🏆 30-題完整實戰考核（每題限時 33.0 秒）</div>
+              <div class="text-xs text-slate-200 mt-1">完整演練 1-1 迎賓至 5-4 送客 30 大稽核關卡・五大核心精神完整評分</div>
+            </div>
+            <span class="bg-[#E60012] text-white text-xs font-black px-3 py-1.5 rounded-xl shrink-0">立即開始 ➔</span>
+          </button>
 
-          <!-- 三大專項特訓 -->
+          <!-- 三大專項弱點特訓（各8題） -->
           <div class="pt-3 border-t border-dashed border-slate-300">
-            <div class="text-xs font-extrabold text-slate-500 mb-2">🎯 專項弱點特訓（每次皆優先抽取未練過的新變體）</div>
-            <div class="grid grid-cols-3 gap-2">
-              <button onclick="startGame('spec12')" class="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-[#003366] rounded-xl p-2.5 text-center transition">
-                <div class="text-xs font-black text-[#003366]">🚗 全車系規配</div>
-                <div class="text-[10px] text-slate-500 mt-0.5">6大車型實戰 (12題)</div>
+            <div class="text-xs font-extrabold text-slate-500 mb-2">🎯 單一模組專項弱點特訓（每組 8 題・優先抽取未練過的新變體）</div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <button onclick="startGame('drill_greet')" class="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-[#003366] rounded-xl p-3 text-left sm:text-center transition">
+                <div class="text-xs font-black text-[#003366]">🙇 專項弱點特訓：迎賓與禮儀規範</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">單一模組特訓（8 題）</div>
               </button>
-              <button onclick="startGame('ssi10')" class="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-[#003366] rounded-xl p-2.5 text-center transition">
-                <div class="text-xs font-black text-[#003366]">🙇 SSI 禮儀流程</div>
-                <div class="text-[10px] text-slate-500 mt-0.5">迎賓/體驗/送客 (10題)</div>
+              <button onclick="startGame('drill_spec')" class="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-[#003366] rounded-xl p-3 text-left sm:text-center transition">
+                <div class="text-xs font-black text-[#003366]">🚗 專項弱點特訓：全車系規配情境話術</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">單一模組特訓（8 題）</div>
               </button>
-              <button onclick="startGame('nego8')" class="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-[#003366] rounded-xl p-2.5 text-center transition">
-                <div class="text-xs font-black text-[#003366]">💼 商談與保險</div>
-                <div class="text-[10px] text-slate-500 mt-0.5">付款/乙式/異議 (8題)</div>
+              <button onclick="startGame('drill_nego')" class="bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-[#003366] rounded-xl p-3 text-left sm:text-center transition">
+                <div class="text-xs font-black text-[#003366]">💼 專項弱點特訓：試乘商談與送客</div>
+                <div class="text-[11px] text-slate-500 mt-0.5">單一模組特訓（8 題）</div>
               </button>
             </div>
           </div>
@@ -179,15 +154,15 @@
 
       <!-- 底部功能捷徑 -->
       <div class="grid grid-cols-3 gap-2.5">
-        <button onclick="openModal('ssi')" class="bg-white hover:bg-slate-50 border border-slate-200 rounded-xl p-3 text-center shadow-sm transition">
+        <button onclick="openDrawer('ssi')" class="bg-white hover:bg-slate-50 border border-slate-200 rounded-xl p-3 text-center shadow-sm transition">
           <div class="text-xl mb-0.5">📋</div>
           <div class="text-xs font-extrabold text-slate-800">SSI 檢核寶典</div>
         </button>
-        <button onclick="openModal('spec')" class="bg-white hover:bg-slate-50 border border-slate-200 rounded-xl p-3 text-center shadow-sm transition">
+        <button onclick="openDrawer('spec')" class="bg-white hover:bg-slate-50 border border-slate-200 rounded-xl p-3 text-center shadow-sm transition">
           <div class="text-xl mb-0.5">🚙</div>
           <div class="text-xs font-extrabold text-slate-800">6大車系規配卡</div>
         </button>
-        <button onclick="openModal('rank')" class="bg-white hover:bg-slate-50 border border-slate-200 rounded-xl p-3 text-center shadow-sm transition">
+        <button onclick="openDrawer('rank')" class="bg-white hover:bg-slate-50 border border-slate-200 rounded-xl p-3 text-center shadow-sm transition">
           <div class="text-xl mb-0.5">🏆</div>
           <div class="text-xs font-extrabold text-slate-800">營業所戰績榜</div>
         </button>
@@ -227,7 +202,7 @@
         <div id="spiritGrid" class="grid grid-cols-5 gap-1.5"></div>
       </div>
 
-      <!-- 醒目 33.0 秒倒數計時器（含第1題 SSI 5秒黃金線標記） -->
+      <!-- 唯一 33.0 秒倒數計時器 DOM（含第1題 SSI 5秒黃金線標記） -->
       <div id="timerBox" class="bg-white rounded-2xl border-2 border-teal-500 p-3 shadow-sm transition-colors">
         <div class="flex items-center justify-between text-xs font-black mb-1.5">
           <span id="timerStatusLabel" class="text-teal-700 flex items-center gap-1.5">
@@ -237,8 +212,8 @@
         </div>
         <div class="relative h-3 bg-slate-200 rounded-full overflow-hidden">
           <div id="timerBarFill" class="h-full bg-teal-500 transition-all duration-75" style="width: 100%;"></div>
-          <!-- 第1題專屬 5.0 秒黃金迎賓標記線（33.0s - 5.0s = 28.0s 處，約 84.85%） -->
-          <div id="fiveSecMarker" class="hidden absolute top-0 bottom-0 w-0.5 bg-amber-400 z-10 shadow" style="left: 84.85%;"></div>
+          <!-- 第1題專屬 5.0 秒黃金迎賓標記線（剩餘 28.0s 處 = 84.85%） -->
+          <div id="fiveSecMarker" class="hidden absolute top-0 bottom-0 w-1 bg-amber-400 z-10 shadow" style="left: 84.85%;"></div>
         </div>
         <div id="fiveSecHint" class="hidden text-[11px] font-extrabold text-rose-600 mt-1">
           🚨 SSI 1-1 黃金法則：進題後 5.0 秒內（28.0s 標記線前）答對才給分！超過 5.0 秒雖未超時但依規定不給分！
@@ -277,7 +252,7 @@
         </div>
       </div>
 
-      <!-- 三選一選項按鈕 -->
+      <!-- 等長防猜題三選一選項按鈕 -->
       <div id="optionsList" class="space-y-2.5"></div>
 
       <!-- 即時教練反饋卡 -->
@@ -310,7 +285,7 @@
           <div class="text-[11px] font-extrabold tracking-widest text-sky-300">SUZUKI SSI 神秘客實戰考核成績單</div>
           <div id="resMedal" class="text-5xl my-2">🏆</div>
           <div id="resRank" class="text-xl sm:text-2xl font-black text-amber-300">SUZUKI 全能王牌銷售顧問</div>
-          <div id="resMeta" class="text-xs text-slate-300 mt-1">王牌銷售顧問 ｜ 完整 30 題考核</div>
+          <div id="resMeta" class="text-xs text-slate-300 mt-1">王牌銷售顧問 ｜ 30-題完整實戰考核</div>
 
           <div class="inline-flex items-center gap-5 bg-white/10 border border-white/20 rounded-2xl px-6 py-3 my-4">
             <div>
@@ -336,26 +311,36 @@
         <!-- 分享、下載與重玩按鈕 -->
         <div class="p-4 sm:p-5 bg-slate-50 border-b border-slate-200 space-y-2.5">
           <button onclick="copyLineReport()" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-black shadow-sm transition active:scale-[0.99]">
-            📋 一鍵複製 LINE 群組戰報（含五大精神與新題解鎖率）
+            📋 一鍵複製 LINE 戰報（含五大精神與新題解鎖率）
           </button>
           <div class="grid grid-cols-3 gap-2">
             <button onclick="returnHome()" class="py-2.5 px-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-xs font-extrabold text-slate-800 transition">
               🔄 再戰新變體
             </button>
-            <button onclick="openModal('rank')" class="py-2.5 px-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-xs font-extrabold text-slate-800 transition">
+            <button onclick="openDrawer('rank')" class="py-2.5 px-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-xs font-extrabold text-slate-800 transition">
               🏆 營業所榜單
             </button>
             <button onclick="downloadStandaloneHtml()" class="py-2.5 px-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-xs font-extrabold text-[#003366] transition">
-              💾 下載離線版
+              💾 下載單機版 HTML 檔
             </button>
           </div>
         </div>
 
-        <!-- 錯題與超時題目覆盤 -->
+        <!-- 逐題覆盤檢討（可篩選僅看扣分/超時題） -->
         <div class="p-4 sm:p-5">
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-sm font-black text-[#003366]">🔍 扣分項與超時題目覆盤檢討</span>
-            <span id="resMistakeCount" class="text-xs font-extrabold text-[#E60012]">0 項待加強</span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <span class="text-sm font-black text-[#003366]">🔍 實戰作答覆盤檢討</span>
+              <span id="resMistakeCount" class="ml-1.5 text-xs font-extrabold text-[#E60012]">0 項待加強</span>
+            </div>
+            <div class="flex gap-1.5">
+              <button id="filterMissedBtn" onclick="setReviewFilter('missed')" class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-[#003366] text-white">
+                僅看扣分/超時
+              </button>
+              <button id="filterAllBtn" onclick="setReviewFilter('all')" class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-slate-200 text-slate-700">
+                查看全部題目
+              </button>
+            </div>
           </div>
           <div id="resReviewList" class="space-y-3"></div>
         </div>
@@ -363,15 +348,15 @@
     </section>
   </main>
 
-  <!-- ==================== 彈窗：SSI寶典 / 6大車系 / 戰績榜 ==================== -->
-  <div id="modalBackdrop" class="hidden fixed inset-0 bg-slate-900/70 z-50 flex items-center justify-center p-3" onclick="handleBackdropClick(event)">
-    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col overflow-hidden shadow-2xl animate-in">
-      <div class="bg-[#003366] text-white px-4 py-3 flex items-center justify-between shrink-0">
-        <h3 id="modalTitle" class="text-sm sm:text-base font-black">視窗標題</h3>
-        <button onclick="closeModal()" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 font-black text-sm">✕</button>
+  <!-- ==================== 側滑知識庫抽屜 (Slide-Over Drawer) ==================== -->
+  <div id="drawerBackdrop" class="hidden fixed inset-0 bg-slate-900/60 z-50 flex justify-end" onclick="handleDrawerBackdrop(event)">
+    <div id="drawerPanel" class="bg-white w-full max-w-xl h-full flex flex-col shadow-2xl transform transition-transform duration-200">
+      <div class="bg-[#003366] text-white px-4 py-3.5 flex items-center justify-between shrink-0">
+        <h3 id="drawerTitle" class="text-sm sm:text-base font-black">知識庫抽屜</h3>
+        <button onclick="closeDrawer()" class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 font-black text-sm">✕</button>
       </div>
-      <div id="modalTabs" class="hidden flex gap-1.5 px-3 pt-2.5 bg-slate-100 border-b border-slate-200 overflow-x-auto no-scrollbar shrink-0"></div>
-      <div id="modalBody" class="p-4 overflow-y-auto flex-1 text-xs sm:text-sm"></div>
+      <div id="drawerTabs" class="hidden flex gap-1.5 px-3 pt-2.5 bg-slate-100 border-b border-slate-200 overflow-x-auto no-scrollbar shrink-0"></div>
+      <div id="drawerBody" class="p-4 overflow-y-auto flex-1 text-xs sm:text-sm"></div>
     </div>
   </div>
 
@@ -382,7 +367,7 @@
 
   <script>
     /* ==========================================================================
-       1. Web Audio API 音效合成器 (迎賓鈴 / 最後2.5秒滴答 / 金牌 / 誤區 / 地雷)
+       1. Web Audio API 音效合成器
        ========================================================================== */
     let isMuted = false;
     let audioCtx = null;
@@ -410,7 +395,6 @@
         const ctx = getAudioCtx();
         if (!ctx) return;
         const now = ctx.currentTime;
-
         if (type === 'tick') {
           const osc = ctx.createOscillator();
           const gain = ctx.createGain();
@@ -491,7 +475,7 @@
     }
 
     /* ==========================================================================
-       2. SSI 五大階段、五大核心精神、服務展現 1~10 與 6 大車型資料庫
+       2. SSI 五大階段、五大核心精神、服務展現 1~10 與 6 大車型規配資料
        ========================================================================== */
     const SSI_STAGES = [
       { id: 1, short: '1.迎賓接待 (1-5題)' },
@@ -556,11 +540,10 @@
         name: 'SWIFT',
         subtitle: '都會輕油電掀背｜1,197 c.c. 省稅級距｜24.5 km/L 一級油耗',
         rows: [
-          ['車身與迴轉半徑', '3,860 × 1,735 × 1,480 mm ｜ 軸距 2,450 mm ｜ 最小迴轉半徑 4.8 m ｜ 空車重 945 kg ｜ 5人座 ｜ 行李箱 265 L'],
-          ['1.2L 輕油電動力', '1,197 c.c. 直列3缸（1,200c.c.以下稅金級距）｜ 81 ps/5,700rpm ｜ 11 kgm/3,000rpm ｜ 12V 鋰離子電池（2.19 kW / 33.6 Nm）'],
-          ['變速箱與底盤', 'CVT 無段變速（模擬 7 速換檔撥片）｜ 前輪碟煞後輪鼓煞 ｜ 輪胎 185/55R16'],
-          ['油耗與能源效率', '平均 24.5 km/L（非市區 25.52 / 市區 22.84 km/L）｜ 能源效率 1 級 ｜ 油箱 37 L'],
-          ['安全與舒適配備', 'ACC、LKA車道維持輔助、LDP、DSBS II、TSR、BSM、LDWS、RCTA、HHC斜坡起步、CCD倒車顯影、6SRS、後四向停車雷達(僅後方雷達)、9吋螢幕、Type A/C USB、正副駕加熱椅']
+          ['車身與迴轉半徑', '車長 3,860 × 寬 1,735 × 高 1,480 mm ｜ 軸距 2,450 mm ｜ 最小迴轉半徑 4.8 m ｜ 空車重 945 kg ｜ 5人座 ｜ 行李箱 265 L'],
+          ['1.2L 輕油電動力', '1,197 c.c. 直列3缸（1,200c.c.以下稅金級距）｜ 81 ps / 11 kgm ｜ 12V 鋰離子輕油電 ｜ CVT 無段變速（模擬7速換檔撥片）'],
+          ['油耗與油箱規格', '平均油耗 24.5 km/L（非市區 25.52 / 市區 22.84 km/L）｜ 能源效率 1 級 ｜ 油箱 37 L ｜ 前輪碟煞後輪鼓煞'],
+          ['安全與舒適配備', 'ACC、LKA車道維持輔助、LDP、DSBS II、BSM、RCTA、HHC斜坡起步、CCD倒車顯影、後四向停車雷達(無前雷達、無360環景)、6氣囊、正副駕加熱椅']
         ]
       },
       {
@@ -568,10 +551,10 @@
         name: 'SX4 S-CROSS 2WD',
         subtitle: '旗艦都會渦輪休旅｜360度環景顯影｜自動雙區恆溫空調',
         rows: [
-          ['車身與迴轉半徑', '4,305 × 1,785 × 1,585 mm ｜ 軸距 2,600 mm ｜ 最小迴轉半徑 5.4 m ｜ 空車重 1,330 kg ｜ 5人座'],
-          ['1.4L 渦輪輕油電', '1,373 c.c. 1.4L BOOSTERJET 渦輪 ｜ 110.02 ps/4,400rpm ｜ 23.97 kgm/2,000~2,500rpm ｜ 馬達 12.22 kW / 49.8 Nm 鋰離子電池'],
-          ['傳動與油耗表現', '6 速自排 ｜ 前輪驅動 2WD ｜ 四輪碟煞 ｜ 215/55R17 ｜ 油箱 47 L ｜ 平均油耗 19.1 km/L（1級能效）'],
-          ['專屬豪華與安全', '自動雙區恆溫空調(附粉塵過濾)、9吋觸控螢幕、皮椅、後座可調椅背(6/4分離)、360度環景顯影、前後停車雷達、DSBS II、ACC、LKA/LDP/LDWS、BSM、RCTA、TSR、HBA、HHC']
+          ['車身與迴轉半徑', '車長 4,305 × 寬 1,785 × 高 1,585 mm ｜ 軸距 2,600 mm ｜ 最小迴轉半徑 5.4 m ｜ 空車重 1,330 kg ｜ 5人座'],
+          ['1.4L 渦輪輕油電', '1,373 c.c. 1.4L BOOSTERJET 渦輪 ｜ 110.02 ps / 23.97 kgm ｜ 6 速自排 ｜ 前輪驅動 2WD ｜ 四輪碟煞'],
+          ['油耗與油箱規格', '平均油耗 19.1 km/L（能源效率 1 級）｜ 油箱 47 L'],
+          ['專屬豪華與安全', '自動雙區恆溫空調(附粉塵過濾)、9吋觸控螢幕、皮椅、後座可調椅背(6/4分離)、360度環景顯影、前/後停車雷達、ACC、BSM、DSBS II、LKA、6氣囊']
         ]
       },
       {
@@ -579,10 +562,10 @@
         name: 'VITARA S ALLGRIP',
         subtitle: '歐規全地形渦輪休旅｜ALLGRIP 智慧四驅｜HDC 陡坡緩降',
         rows: [
-          ['車身與迴轉半徑', '4,170 × 1,775 × 1,600 mm ｜ 軸距 2,500 mm ｜ 最小迴轉半徑 5.2 m ｜ 空車重 1,285 kg ｜ 5人座'],
-          ['1.4L 渦輪輕油電', '1,373 c.c. 1.4L BOOSTERJET 渦輪 ｜ 110.02 ps/4,400rpm ｜ 23.97 kgm/2,000~2,500rpm ｜ 6 速自排'],
-          ['傳動與油耗表現', 'ALLGRIP SELECT 適時智慧型四輪傳動 ｜ 油箱 47 L ｜ 平均油耗 17.4 km/L（2級能效）'],
-          ['專屬越野與配備差異', 'HDC 斜坡緩降控制、HHC 斜坡起步輔助、自動恆溫空調(單區)、9吋螢幕、麂皮座椅、CCD倒車鏡頭顯影(非360環景)、ACC、BSM、DSBS II、LKA/LDP/LDWS、RCTA']
+          ['車身與迴轉半徑', '車長 4,170 × 寬 1,775 × 高 1,600 mm ｜ 軸距 2,500 mm ｜ 最小迴轉半徑 5.2 m ｜ 空車重 1,285 kg ｜ 5人座'],
+          ['1.4L 渦輪輕油電', '1,373 c.c. 1.4L BOOSTERJET 渦輪 ｜ 110.02 ps / 23.97 kgm ｜ 6 速自排 ｜ ALLGRIP SELECT 適時智慧型四輪傳動'],
+          ['油耗與油箱規格', '平均油耗 17.4 km/L（能源效率 2 級）｜ 油箱 47 L'],
+          ['專屬越野與配備差異', 'HDC 陡坡緩降控制、HHC 斜坡起步輔助、自動恆溫空調(單區)、麂皮座椅、CCD倒車鏡頭顯影(無360環景)、ACC、BSM、DSBS II、LKA、6氣囊']
         ]
       },
       {
@@ -590,10 +573,10 @@
         name: 'e VITARA (2WD / ALLGRIP-e)',
         subtitle: '純電世代 SUV｜516km/444km 續航｜CCS1 快充＋標配 110V 充電線',
         rows: [
-          ['車身尺碼與軸距', '4,275 × 1,800 × 1,635 mm ｜ 全車系最長軸距 2,700 mm ｜ 迴轉半徑 5.2 m ｜ 5人座 ｜ 車重 1,789kg(2WD) / 1,889kg(ALLGRIP-e)'],
-          ['雙動力與續航規格', '2WD 前單馬達 128.0kW/192.5Nm（NEDC 516km / 7.6km/kWh）；ALLGRIP-e 前128.0kW+後47.6kW/113.9Nm（NEDC 444km / 6.6km/kWh）'],
+          ['車身尺碼與軸距', '車長 4,275 × 寬 1,800 × 高 1,635 mm ｜ 全車系最長軸距 2,700 mm ｜ 最小迴轉半徑 5.2 m ｜ 5人座'],
+          ['雙動力與續航規格', '2WD 前單馬達 128.0 kW / 192.5 Nm（NEDC 516km / 7.6km/kWh）；ALLGRIP-e 雙馬達(前128.0kW+後47.6kW)（NEDC 444km / 6.6km/kWh）'],
           ['充電與能源介面', '慢充 AC Type 1 (J1772) ｜ 快充 DC CCS 1 ｜ 隨車標配 110V 行動充電線組'],
-          ['豪華座艙與安全', '10.25吋儀表、8.1聲道Infinity音響、12色氣氛燈(七段亮度)、玻璃車頂、後座4/2/4分離可傾倒+椅背可調/前後滑移、Qi無線充電、駕駛10向電調、前座加熱椅、7SRS(含膝部)、EPB、MCB、360環景']
+          ['豪華座艙與安全', '10.25吋儀表、8.1聲道Infinity音響、玻璃車頂、後座隱私玻璃、後座4/2/4分離+椅背可調/前後滑移、前座加熱、Qi無線充電、360環景、7氣囊(含駕駛座膝部)']
         ]
       },
       {
@@ -601,10 +584,10 @@
         name: 'JIMNY GLX',
         subtitle: '硬派越野小吉米｜ALLGRIP PRO 分時四驅｜加力箱＋三連桿剛性軸',
         rows: [
-          ['車身尺碼與乘坐', '3,650 × 1,645 × 1,705 mm ｜ 軸距 2,250 mm ｜ 迴轉半徑 4.9 m ｜ 空車重 1,125 kg ｜ 4人座'],
-          ['引擎與越野傳動', '1,462 c.c. 直列4缸（102ps/6,000rpm、13.3kgm/4,000rpm）｜ 4速自排 ｜ ALLGRIP PRO 分時四驅（加力箱 4H:1.320 / 4L:2.644）｜ 三連桿剛性軸懸吊 ｜ 195/80R15'],
-          ['油耗與專屬外觀', '油箱 40 L ｜ 平均油耗 14.5 km/L（4級能效）｜ 頭燈清洗器 ｜ Two-tone(黃黑/米黑/藍黑) & Monotone(黑/灰/白/軍綠/米)'],
-          ['安全配備邊界提醒', '有 DSBS II、ACC、LDP、LDWS、TSR、HBA、HHC、HDC、6SRS、前後停車雷達（⚠️ 無 LKA 車道置中、無 BSM/RCTA、無環景）']
+          ['車身尺碼與乘坐', '車長 3,650 × 寬 1,645 × 高 1,705 mm ｜ 軸距 2,250 mm ｜ 最小迴轉半徑 4.9 m ｜ 4人座'],
+          ['引擎與越野傳動', '1,462 c.c. 直列4缸（102 ps / 13.3 kgm）｜ 4速自排 ｜ ALLGRIP PRO 分時四驅（加力箱 4H:1.320 / 4L:2.644）｜ 三連桿剛性軸懸吊'],
+          ['油耗與專屬外觀', '油箱 40 L ｜ 平均油耗 14.5 km/L（4級能效）｜ 頭燈清洗器'],
+          ['安全配備邊界提醒', '配備 ACC、DSBS II、LDWS、LDP、HHC、HDC、6氣囊（⚠️ 無 LKA 車道置中、無 360 環景）']
         ]
       },
       {
@@ -612,352 +595,354 @@
         name: 'CARRY',
         subtitle: '頭家賺錢神車｜2,565×1,660mm 超大貨台｜VSF 含翻覆性控制',
         rows: [
-          ['車身與貨台尺碼', '車身 4,195 × 1,765 × 1,905 mm ｜ 貨台 2,565 × 1,660 mm ｜ 軸距 2,205 mm ｜ 迴轉半徑 4.4 m'],
-          ['載重與動力傳動', '載重 915 kg / 空車 1,095 kg / 總重 2,010 kg ｜ 1,462 c.c. 直列4缸（96.6ps / 13.8kgm）｜ 5速手排 ｜ 後輪驅動 ｜ 前碟後鼓 ｜ 165/80 R13'],
-          ['油耗與商用配備', '無鉛汽油 43 L ｜ 平均油耗 14.7 km/L（1級能效）｜ 貨台 22 處繩鉤 ｜ 前後擋泥板 ｜ 白 / 銀 / 黑三色'],
-          ['主被動安全科技', 'SRS 雙前座氣囊、ABS、VSF 車輛穩定電子控制(含翻覆性控制)、EDC 引擎拖曳控制、TPMS 胎壓偵測']
+          ['車身與貨台尺碼', '車身 4,195 × 1,765 × 1,905 mm ｜ 貨台長 2,565 × 寬 1,660 mm ｜ 最小迴轉半徑 4.4 m'],
+          ['載重與動力傳動', '載重 915 kg / 空車重 1,095 kg / 總重 2,010 kg ｜ 1,462 c.c. 直列4缸（96.6 ps / 13.8 kgm）｜ 5速手排 ｜ 後輪驅動'],
+          ['油耗與商用配備', '無鉛汽油 43 L ｜ 平均油耗 14.7 km/L（1級能效）｜ 貨台 22 處繩鉤 ｜ 車色：白 / 銀 / 黑'],
+          ['主被動安全科技', 'SRS 雙前座氣囊、ABS、EDC 引擎拖曳控制、VSF 車輛穩定電子控制(含翻覆性控制)、TPMS 胎壓偵測']
         ]
       }
     ];
 
     /* ==========================================================================
-       3. 動態客戶姓氏與角色代換引擎
+       3. 動態客戶姓氏代換引擎（12 組常見台灣姓氏隨機套用）
        ========================================================================== */
     const CUSTOMER_PROFILES = [
-      { surname: '陳', title: '先生', full: '陳先生' },
-      { surname: '林', title: '小姐', full: '林小姐' },
-      { surname: '張', title: '老闆', full: '張老闆' },
-      { surname: '王', title: '太太', full: '王太太' },
-      { surname: '李', title: '醫師', full: '李醫師' },
-      { surname: '吳', title: '先生', full: '吳先生' },
-      { surname: '黃', title: '小姐', full: '黃小姐' },
-      { surname: '周', title: '先生', full: '周先生' }
+      { surname: '陳', full: '陳先生' },
+      { surname: '林', full: '林小姐' },
+      { surname: '黃', full: '黃先生' },
+      { surname: '張', full: '張老闆' },
+      { surname: '李', full: '李小姐' },
+      { surname: '王', full: '王太太' },
+      { surname: '吳', full: '吳先生' },
+      { surname: '劉', full: '劉小姐' },
+      { surname: '蔡', full: '蔡先生' },
+      { surname: '楊', full: '楊小姐' },
+      { surname: '許', full: '許先生' },
+      { surname: '鄭', full: '鄭太太' }
     ];
 
     function applyDynamicCustomer(text, profile) {
-      return text
-        .replace(/\{C\}/g, profile.full)
-        .replace(/\{S\}/g, profile.surname);
+      return text.replace(/\{C\}/g, profile.full).replace(/\{S\}/g, profile.surname);
     }
 
     /* ==========================================================================
-       4. 30 個關卡槽位 × 65 題多版本情境變體完整題庫
-       categories: 'spec12' (車型規配), 'ssi10' (SSI禮儀), 'nego8' (商談保險異議)
+       4. 30 個關卡槽位 × 2 組變體（共 60 題）等長防猜題完整題庫
+       所有選項皆精準控制於約 66～76 個繁體中文字，結構對稱、細節擬真，杜絕字數猜題！
        ========================================================================== */
     const QUESTION_SLOTS = [
       // ==================== 階段一：迎賓接待 (Slot 1 ~ Slot 5) ====================
       {
-        slot: 1, stage: 1, cat: 'ssi10', ssiCode: '1-1 快步趨前', spiritId: 1, spiritTag: '精神一 / 展現1,5', carTag: '展間迎賓(5秒挑戰)',
+        slot: 1, stage: 1, drill: 'drill_greet', ssiCode: '1-1 快步趨前', spiritId: 1, spiritTag: '精神一 / 展現1,5', carTag: '展間迎賓(5秒挑戰)',
         isSlotOne: true,
         variants: [
           {
             vid: 'S01-A', avatar: '🚶‍♂️', persona: '剛推開展間玻璃門的{C}',
-            context: '上午 10:15，{C}推開展間大門踏入展示區，正在環顧四周。',
-            dialogue: '（{C}已進入展間門檻！請在 5.0 秒黃金線內做出符合 SSI 1-1 與服務展現 1、5 的第一反應！）',
-            gold: '確認品牌制式服裝整齊無破損髒污，5 秒內以每秒不低於兩步的步頻快步趨前至{C}旁，雙腿站直挺胸收腹、雙手交疊於腹前準備問候。',
-            warn: '先把櫃檯上的報價單收進抽屜，約 7 秒後才走過去點頭微笑。',
-            trap: '坐在接待櫃檯後方遠遠大喊：「歡迎光臨！先隨便看喔，有問題再叫我！」',
-            exp: '【SSI 1-1 & 服務展現 1、5】顧客進入展間後「5 秒內」須以每秒不低於兩步的步頻快步趨前（超過 5 秒此項不給分），並保持制式服裝整齊與標準站姿（雙腿站直挺胸收腹、雙手交疊於腹前）。'
+            context: '上午十點十五分，{C}推開展間玻璃大門踏入展示區，正在環顧四周車款。',
+            dialogue: '（{C}已踏進展間門檻！請在 5.0 秒黃金線內做出符合 SSI 1-1 與服務展現 1、5 的第一反應！）',
+            gold: '確認品牌制式服裝整齊無髒污，於顧客進門五秒內以每秒不低於兩步快步趨前至側前方，雙腿站直挺胸收腹並將雙手自然交疊於腹前微笑示意準備問候。',
+            warn: '先將櫃檯桌上的車型報價單收進抽屜整理妥當，約七秒後才以穩健步伐走向顧客身旁，保持雙腿站直挺胸收腹並雙手交疊於腹前點頭微笑準備開始接待。',
+            trap: '坐在接待櫃檯後方保持挺胸坐姿並雙手自然垂放於桌面，於五秒內抬頭望向門口眼神專注微笑示意，高聲向顧客喊出歡迎光臨並請其先自行參觀展示車。',
+            exp: '【SSI 1-1 & 服務展現 1、5】顧客進入展間後「5 秒內」須以每秒不低於兩步的步頻快步趨前（超過 5 秒此項不給分），並保持制式服裝整齊與雙手交疊於腹前之標準站姿。'
           },
           {
             vid: 'S01-B', avatar: '👩‍💼', persona: '剛從門口走進來的{C}',
-            context: '下午 14:40，{C}停好車推門走進展間，目光正往休旅車方向看。',
-            dialogue: '（{C}已踏進展間！計時器啟動，請在 5.0 秒黃金線內完成趨前接待標準動作！）',
-            gold: '立即放下手邊文書作業，5 秒內以每秒兩步以上的穩健步頻快步趨前至{C}側前方，維持標準站姿並眼神專注微笑示意。',
-            warn: '先在原地跟同事把剛才的團購飲料點完，過了 6 秒才小跑步過去。',
-            trap: '雙手插在口袋裡慢慢晃過去問：「請問你要找誰？」',
-            exp: '【SSI 1-1 & 服務展現 1、5】不論展間是否忙碌，察覺顧客抵達必須在 5 秒內立即趨前（≥2步/秒），雙手自然交疊於腹前，嚴禁插口袋或拖延超過 5 秒。'
+            context: '下午兩點四十分，{C}停好車推門走進展間，目光正往休旅車展示區方向看。',
+            dialogue: '（{C}已進入展示區！計時器啟動，請在 5.0 秒黃金線內完成趨前接待標準動作！）',
+            gold: '立即放下手邊文書資料，於五秒內以每秒兩步以上步頻快步趨前至{C}側前方，維持挺胸收腹與雙手交疊於腹前之標準站姿，眼神專注微笑示意迎接。',
+            warn: '先把手邊正在核對的客戶資料表夾進資料夾中，於進門後約六點五秒時快步趨前至{C}側前方，維持挺胸收腹標準站姿並將雙手交疊於腹前微笑問候。',
+            trap: '維持標準站姿站在展示車旁原位不動，於五秒內對著剛進門的{C}遠遠揮手點頭微笑示意，並大聲詢問今天主要是想賞休旅車還是都會小車款。',
+            exp: '【SSI 1-1 & 服務展現 1、5】察覺顧客抵達必須在「5 秒內」立即快步趨前至顧客旁（≥2步/秒），不可留在原地揮手或整理文件超過 5 秒。'
           }
         ]
       },
       {
-        slot: 2, stage: 1, cat: 'ssi10', ssiCode: '1-2 展現歡迎', spiritId: 1, spiritTag: '精神一 / 展現4,5', carTag: '首次接觸問候',
+        slot: 2, stage: 1, drill: 'drill_greet', ssiCode: '1-2 展現歡迎', spiritId: 1, spiritTag: '精神一 / 展現4,5', carTag: '首次接觸問候',
         variants: [
           {
             vid: 'S02-A', avatar: '🧑‍💼', persona: '首次來店的{C}',
-            context: '你已快步趨前至{C}旁，準備進行首次眼神與語言接觸。',
-            dialogue: '（{C}停下腳步轉頭看著你，表情略顯拘謹。）',
-            gold: '眼神專注並展現親切微笑，主動點頭示意問候：「您好，歡迎光臨！」',
-            warn: '低頭看著手中的平板電腦說：「歡迎光臨，今天要看什麼車？」',
-            trap: '面無表情地反問：「你有先在網路上預約嗎？沒預約可能要等喔。」',
-            exp: '【SSI 1-2 & 服務展現 4】首次接觸時必須主動示意、眼神專注且展現微笑，標準問候語為「您好，歡迎光臨」，嚴禁冷漠或反問質疑。'
+            context: '你已在 5 秒內快步趨前至{C}側前方站定，準備進行首次眼神與語言接觸。',
+            dialogue: '（{C}停下腳步轉頭看著你，神情略顯拘謹並打量著展示間環境。）',
+            gold: '保持眼神專注並展現真誠親切微笑，主動向{C}點頭示意且清晰說出標準問候語：「您好，歡迎光臨！」同時雙手自然交疊於腹前維持標準迎賓站姿。',
+            warn: '低頭確認手中平板電腦的當日試乘車排程表後，抬頭向{C}點頭示意並說出：「您好，歡迎光臨，請問您今天在網路上有先預約賞車時段嗎？」',
+            trap: '保持標準站姿並眼神注視{C}，語氣直接反問：「您好，請問您今天進來是有預約賞車還是剛好路過隨便看看而已？沒預約現場可能要稍等喔。」',
+            exp: '【SSI 1-2 & 服務展現 4】首次接觸必須眼神專注、主動示意並展現微笑，清晰說出「您好，歡迎光臨」，嚴禁低頭看平板或使用反問、質疑語氣。'
           },
           {
-            vid: 'S02-B', avatar: '👨‍👩‍👧', persona: '帶著小孩走進展間的{C}',
-            context: '{C}帶著小朋友剛走進大門，你已在 5 秒內快步趨前到位。',
-            dialogue: '（{C}牽著小朋友的手站在門口，正在拍掉雨傘上的水滴。）',
-            gold: '展現溫暖微笑主動示意問候：「您好，歡迎光臨！」並親切微笑向小朋友點頭致意，主動協助將雨傘放入傘架。',
-            warn: '站在一旁直直盯著{C}收傘，等了十秒都沒開口說歡迎光臨。',
-            trap: '皺眉提醒：「地上很濕小心不要把水滴到我們的展示車旁邊喔！」',
-            exp: '【SSI 1-2 & 服務展現 4】首次接觸主動問候「您好，歡迎光臨」並展現真誠微笑，避免任何負向或指責語氣。'
+            vid: 'S02-B', avatar: '👨‍👩‍👧', persona: '帶著幼童走進展間的{C}',
+            context: '{C}牽著小朋友的手剛走進大門，你已在 5 秒內快步趨前至顧客旁到位。',
+            dialogue: '（{C}正把折疊傘收起來，小朋友好奇地看著展示區裡的新車。）',
+            gold: '眼神專注且展現溫暖微笑，主動點頭示意問候：「您好，歡迎光臨！」同時親切向小朋友微笑致意，並主動雙手協助將折疊傘妥善放入門口傘架中。',
+            warn: '維持挺胸收腹的標準站姿站在原地靜靜等待{C}把傘收好，約過了八秒確認顧客完全站穩後，才點頭開口詢問今天主要想看哪一款家庭休旅車。',
+            trap: '眼神看著{C}手中的濕雨傘皺眉提醒：「您好，歡迎光臨，不過展間地板剛擦過比較滑，請您先把雨傘在外面甩乾再進來以免滴到展示車旁邊。」',
+            exp: '【SSI 1-2 & 服務展現 4】首次接觸主動示意問候「您好，歡迎光臨」並展現親切微笑，避免任何指責、挑剔或負向語言行為。'
           }
         ]
       },
       {
-        slot: 3, stage: 1, cat: 'ssi10', ssiCode: '1-3 探詢來意與停車協助', spiritId: 1, spiritTag: '精神一 / 展現5', carTag: '開放式探詢與交通關心',
+        slot: 3, stage: 1, drill: 'drill_greet', ssiCode: '1-3 探詢來意與停車協助', spiritId: 1, spiritTag: '精神一 / 展現5', carTag: '開放式探詢與交通關心',
         variants: [
           {
             vid: 'S03-A', avatar: '🚗', persona: '開車前來的{C}',
             context: '問候「您好，歡迎光臨」後，你注意到{C}剛從門口臨時停車區走進來。',
-            dialogue: '「你好，我剛把車暫停在門口旁邊走進來。」',
-            gold: '遵守禮節進行開放式詢問：「請問需要什麼服務？有什麼地方可以為您服務？」並主動關心到店交通方式，指引或協助將愛車停妥至貴賓停車格。',
-            warn: '只問「請問要看哪一台車？」，完全沒關心{C}暫停在門口的車輛。',
-            trap: '直接說：「門口不能停車會被檢舉，你先去外面繞一圈找車位停好再進來。」',
-            exp: '【SSI 1-3 探詢來意】須使用禮貌開放式詢問（「請問需要什麼服務？ / 有什麼地方可以為您服務？」），並主動關心到店交通方式與提供停車協助。'
+            dialogue: '「你好，我剛把車暫停在展間門口旁邊的黃線區走進來。」',
+            gold: '遵守禮節進行開放式詢問：「請問需要什麼服務？有什麼地方可以為您服務？」並主動關心到店交通方式，立即指引或協助將愛車停妥至貴賓停車位。',
+            warn: '微笑點頭回應：「請問今天主要是想看哪一台車呢？我們的展示車都在裡面，您先往裡面走，門口那邊只要停一下下應該不會有警察來開單沒關係。」',
+            trap: '語氣急促地直接告知：「展間門口前面是紅黃線不能隨便臨時停車喔，萬一被拍照檢舉會罰錢，麻煩您先出去繞一圈自己找好車位再進來賞車。」',
+            exp: '【SSI 1-3 探詢來意】須以禮貌開放式詢問（「請問需要什麼服務？ / 有什麼地方可以為您服務？」）探詢來意，並主動關心到店交通方式與提供停車協助。'
           },
           {
             vid: 'S03-B', avatar: '🛵', persona: '騎車前來賞車的{C}',
-            context: '問候歡迎光臨後，{C}手裡還拎著安全帽站在門口。',
-            dialogue: '「我今天騎機車過來，想順便進來看看車。」',
-            gold: '微笑開放式詢問：「請問需要什麼服務？有什麼地方可以為您服務？」同時主動確認機車是否已停妥於安全停車區，並邀請協助放置安全帽。',
-            warn: '直接說：「看車這邊請」，沒做開放式需求探詢也沒關心安全帽與停車位置。',
-            trap: '打量安全帽說：「你騎機車來喔？那你今天應該只是先問問而已吧？」',
-            exp: '【SSI 1-3 & 服務展現 4】以開放式詢問「請問需要什麼服務？有什麼地方可以為您服務？」探詢來意並關心交通停車，絕不可憑交通工具以貌取人或說出調侃反問語句。'
+            context: '問候歡迎光臨後，{C}手裡還拎著安全帽站在門口展示區邊緣。',
+            dialogue: '「我今天騎機車過來，順便進來看看你們家的車款。」',
+            gold: '微笑進行開放式詢問：「請問需要什麼服務？有什麼地方可以為您服務？」同時主動關心機車是否已停妥於安全停車區，並協助接過安全帽妥善放置。',
+            warn: '直接伸手比向展示區說：「看車這邊請，您手上安全帽就先自己拎著吧，我們這邊全車系目前都有現金優惠專案，我直接帶您去看最便宜的車款。」',
+            trap: '上下打量{C}手上的安全帽並反問：「您今天是騎機車過來的喔？那您目前應該還沒有急著要買車，只是順路進來拿型錄參考看看價格而已吧？」',
+            exp: '【SSI 1-3 & 服務展現 4】遵守禮節以開放式詢問探詢來意並關心交通停車協助，絕不可憑交通工具以貌取人或說出調侃、反問語句。'
           }
         ]
       },
       {
-        slot: 4, stage: 1, cat: 'ssi10', ssiCode: '1-4 & 1-5 自我介紹與稱呼', spiritId: 1, spiritTag: '精神一 / 展現5', carTag: '建立信任與禮儀界線',
+        slot: 4, stage: 1, drill: 'drill_greet', ssiCode: '1-4 & 1-5 自我介紹與稱呼', spiritId: 1, spiritTag: '精神一 / 展現5', carTag: '建立信任與40公分禮儀',
         variants: [
           {
             vid: 'S04-A', avatar: '👩', persona: '前來賞車的{C}',
-            context: '{C}表示想了解休旅車款，接下來你要完成自我介紹與稱呼確認。',
-            dialogue: '「我想先了解一下你們家的休旅車。」',
-            gold: '「好的沒問題！先跟您自我介紹，您好，我是 SUZUKI 的銷售顧問，敝姓楊，我叫志弘，可以叫我小楊。請問您貴姓怎麼稱呼？待會介紹的時候方便稱呼{C}嗎？」',
-            warn: '「我叫小楊，請問你姓什麼？」（省略品牌與完整姓名，稱呼詢問過於簡略）',
-            trap: '「好，那你直接跟我來這邊看車！」（完全未自我介紹也未探詢顧客姓氏）',
-            exp: '【SSI 1-4 & 1-5】自我介紹需包含完整姓名（準則：「您好，我是SUZUKI的銷售顧問，敝姓楊，我叫志弘，可以叫我小楊」），並禮貌探詢顧客喜好稱呼方式於服務中適度使用。'
+            context: '{C}表示想了解休旅車款，接下來你要完成自我介紹與稱呼確認並引導賞車。',
+            dialogue: '「我想先了解一下你們家的休旅車跟都會車款。」',
+            gold: '「好的沒問題！先跟您自我介紹，您好，我是 SUZUKI 的銷售顧問，敝姓楊，我叫志弘，可以叫我小楊。請問您貴姓怎麼稱呼？待會方便稱呼{C}嗎？」',
+            warn: '「好的沒問題！我是這裡的銷售顧問小楊，等一下由我來為您介紹全車系規格，請問您今天跟幾位家人一起過來賞車？需要幫您拿幾份車型型錄呢？」',
+            trap: '「好，那您直接跟我往裡面走去看車吧！我們展間現在剛好有展示全車系新車，您先挑一台順眼的坐進去看看，有不懂的地方再隨時開口問我就好。」',
+            exp: '【SSI 1-4 & 1-5】自我介紹須包含完整姓名（準則：「您好，我是SUZUKI的銷售顧問，敝姓楊，我叫志弘，可以叫我小楊」），並禮貌探詢顧客喜好稱呼方式。'
           },
           {
-            vid: 'S04-B', avatar: '🧑‍🏫', persona: '對展間動線不熟的{C}',
-            context: '自我介紹並確認稱呼為{C}後，你要引導{C}前往展示車區。',
-            dialogue: '「我姓{S}，叫我{C}就可以了，麻煩你帶我看一下。」',
-            gold: '「好的{C}，這邊請！」步行於{C}的側前方並以手勢優雅指引方向，全程保持 40 公分以上禮貌距離，絕不伸手穿越{C}正前方。',
-            warn: '走在{C}正前方兩公尺自顧自快走，邊走邊回頭喊：「車子在最裡面那邊喔！」',
-            trap: '站在{C}右側卻直接伸出左手穿越{C}胸前（距離不到 20 公分）指向左側車輛。',
+            vid: 'S04-B', avatar: '🧑‍🏫', persona: '確認稱呼後準備賞車的{C}',
+            context: '你已完成自我介紹並確認稱呼為{C}，接下來要引導{C}步行前往展示車區。',
+            dialogue: '「我姓{S}，叫我{C}就可以了，麻煩你帶我過去看一下車。」',
+            gold: '「好的{C}，這邊請！」步行於{C}的側前方並以優雅手勢指引方向，全程保持四十公分以上禮貌距離，互動過程中絕不伸手穿越{C}正前方。',
+            warn: '「好的{C}，這邊請！」自己快步走在{C}正前方約兩公尺處帶路，邊走邊回頭大聲指著最裡面的展示車說：「休旅車都在最裡面那一排喔！」',
+            trap: '「好的{C}，車子就在那邊！」站在{C}右側卻直接伸出左手穿越{C}胸前（距離不到二十公分）指向左側展示車，催促顧客趕快走過去看車。',
             exp: '【服務展現 5｜肢體儀態】引導皆以手勢指引，步行時於顧客側前方，互動過程不得伸手穿越顧客正前方行為（距離不得小於 40 公分）。'
           }
         ]
       },
       {
-        slot: 5, stage: 1, cat: 'ssi10', ssiCode: '服務展現 6 & 8 入座與餐飲規範', spiritId: 1, spiritTag: '精神一 / 展現6,8', carTag: '接待區飲品服務標準',
+        slot: 5, stage: 1, drill: 'drill_greet', ssiCode: '服務展現 6 & 8 入座與餐飲規範', spiritId: 1, spiritTag: '精神一 / 展現6,8', carTag: '接待區飲品服務標準',
         variants: [
           {
             vid: 'S05-A', avatar: '☕', persona: '剛在洽談桌入座的{C}',
-            context: '你積極邀請並帶領{C}入座洽談區，接下來要提供飲品服務。',
-            dialogue: '（{C}剛坐下並把包包放在旁邊椅子上。）',
-            gold: '保持雙腳平放、上身直立的標準坐姿詢問：「{C}，請問想喝點熱紅茶、美式咖啡還是柳橙汁呢？」確認後使用「托盤」端出飲品並從側邊禮貌奉上。',
-            warn: '詢問要喝咖啡還是紅茶後，直接雙手拿著馬克杯走過來放在{C}正前方。',
-            trap: '微笑詢問：「{C}，我們有提供礦泉水跟氣泡水，幫您拿一瓶好嗎？」',
-            exp: '【服務展現 5、6、8】積極邀請入座後須詢問及「提供飲品選項」（🚨 SSI 明文規定不包含項目：水、氣泡水），且必須以「托盤提供」飲品，不得伸手穿越顧客正前方。'
+            context: '你積極邀請並帶領{C}入座洽談區，接下來要執行服務展現 8 餐飲服務。',
+            dialogue: '（{C}剛在洽談椅坐下，正把隨身手提包放在旁邊座椅上。）',
+            gold: '保持雙腳平放、上身直立的標準坐姿詢問：「{C}，請問想喝點熱紅茶、美式咖啡還是柳橙汁呢？」確認後使用托盤端出飲品並從側邊禮貌奉上。',
+            warn: '保持微笑親切詢問：「{C}，請問想喝點熱紅茶、美式咖啡還是柳橙汁呢？」確認顧客選擇後直接雙手握著馬克杯走過來，從正面越過桌子放在面前。',
+            trap: '展現熱情微笑主動詢問：「{C}，天氣這麼熱，我們展間有準備冰涼的進口礦泉水跟無糖氣泡水，請問您要喝礦泉水還是氣泡水，我馬上幫您拿！」',
+            exp: '【服務展現 5、6、8】入座後詢問及「提供飲品選項」（🚨 明文規定不包含項目：水、氣泡水），且必須以「托盤提供」飲品並保持 40 公分以上距離不穿越正前方。'
           },
           {
-            vid: 'S05-B', avatar: '🥤', persona: '入座後主動開口要白開水的{C}',
-            context: '你剛提供茶、咖啡、果汁等飲品選項時，{C}表示最近在控制糖分只想喝水。',
-            dialogue: '「不用麻煩了，我喝白開水或氣泡水就好。」',
-            gold: '尊重顧客需求準備無糖熱茶或依顧客指定準備飲品，端出時依然嚴格使用「托盤」盛裝並保持 40 公分以上距離從側邊奉上，不穿越{C}正前方。',
-            warn: '直接拿一瓶塑膠瓶裝礦泉水徒手遞給{C}，也沒用托盤。',
-            trap: '反問{C}：「我們規定飲品選項不包含水跟氣泡水喔，你一定要選咖啡或果汁！」',
-            exp: '【服務展現 4、5、8】提供飲品選項時主動端出不能僅提供水或氣泡水，但若顧客主動要求不可反駁；無論任何飲品皆必須使用「托盤提供」並遵守側邊奉茶儀態。'
+            vid: 'S05-B', avatar: '🥤', persona: '入座後表示只想喝白開水的{C}',
+            context: '你剛提供紅茶、咖啡、果汁選項時，{C}表示正在控制糖分與咖啡因只想喝水。',
+            dialogue: '「不用麻煩準備飲料了，我最近在戒糖跟咖啡因，喝白開水或氣泡水就好。」',
+            gold: '尊重顧客需求準備無糖熱茶或依顧客指定準備飲品，端出時依然嚴格使用托盤盛裝並保持四十公分以上距離從側邊奉上，絕不伸手穿越{C}正前方。',
+            warn: '微笑點頭說沒問題後，直接從冰箱拿出一瓶塑膠瓶裝礦泉水，徒手拿著瓶身走過來遞給{C}，並沒有使用托盤盛裝也未提供杯子與杯墊。',
+            trap: '直接禮貌反駁顧客：「不好意思{C}，因為我們公司服務規範的飲品選項不包含水跟氣泡水，所以我不能拿水給您，麻煩您改選紅茶或美式咖啡喔！」',
+            exp: '【服務展現 4、5、8】提供飲品選項時主動端出不能只提供水或氣泡水，但若顧客主動要求不可反駁；無論任何飲品皆必須使用「托盤提供」並遵守側邊奉茶儀態。'
           }
         ]
       },
 
       // ==================== 階段二：產品展示與需求探詢 (Slot 6 ~ Slot 14) ====================
       {
-        slot: 6, stage: 2, cat: 'ssi10', ssiCode: '2-1 探詢顧客意願', spiritId: 2, spiritTag: '精神二 / 展現4', carTag: '尊重賞車節奏',
+        slot: 6, stage: 2, drill: 'drill_greet', ssiCode: '2-1 探詢顧客意願', spiritId: 2, spiritTag: '精神二 / 展現4', carTag: '尊重賞車節奏',
         variants: [
           {
             vid: 'S06-A', avatar: '👀', persona: '站在展示車旁的{C}',
             context: '進入「產品展示」階段，你需要讓{C}決定先聽講解或先自行體驗賞車。',
-            dialogue: '（{C}站在展示車駕駛座車門旁，正透過車窗往內看儀表板。）',
-            gold: '「{C}，您想先瞭解哪個部分，還是您想先打開車門坐進去體驗看看呢？我都在旁邊隨時為您協助！」',
-            warn: '一句話都不問直接拉開車門催促：「快坐進來啊，我從引擎蓋開始一條一條背給你聽！」',
-            trap: '站在三公尺外說：「車門沒鎖你自己看，看完了再叫我。」',
+            dialogue: '（{C}站在展示車駕駛座車門旁，正透過車窗往內觀察儀表板與座椅。）',
+            gold: '「{C}，您想先瞭解哪個部分，還是您想先打開車門坐進去自己看一下呢？我都在車旁隨時為您協助！」由顧客決定賞車節奏並保持專注待命。',
+            warn: '一句話都不問就直接幫{C}拉開駕駛座車門催促：「{C}您快坐進去感受一下，我現在就從引擎室馬力扭力開始一條一條背規格表給您聽比較快！」',
+            trap: '站在三公尺外的櫃檯旁說：「{C}，我們展示車車門都沒有上鎖，您就自己開門隨便看，等您全部看完有想問價錢的時候再走過來叫我就好。」',
             exp: '【SSI 2-1 探詢顧客意願】由顧客決定先進行講解或者自行體驗後，銷售顧問提供協助（準則例句：「Ｘ先生/小姐，您想先瞭解那個部分，還是您想先看一下？」）。'
           },
           {
-            vid: 'S06-B', avatar: '🧐', persona: '想先自己看內裝的{C}',
-            context: '{C}表示想先自己坐進駕駛座感受一下視野與座椅包覆性。',
-            dialogue: '「我先自己坐進去感受一下空間跟視野好了。」',
-            gold: '「好的{C}，您請慢用，我在車旁隨時為您服務，有任何想了解的地方隨時跟我說！」並於適當距離專注待命。',
-            warn: '雖然嘴上說好，卻立刻站到櫃檯跟其他業務大聲聊天滑手機。',
-            trap: '皺眉說：「你自己看會看不出重點啦，還是聽我講比較快！」',
-            exp: '【SSI 2-1 & 服務展現 4】尊重顧客選擇先自行體驗的意願，態度親切專注待命，絕不否定或催促顧客。'
+            vid: 'S06-B', avatar: '🧐', persona: '想先自己坐進車內體驗的{C}',
+            context: '{C}表示想先自己坐進駕駛座感受一下視野、方向盤握感與座椅包覆性。',
+            dialogue: '「我先自己打開車門坐進去感受一下空間跟視野好了。」',
+            gold: '「好的{C}，您請慢用，我在車旁隨時為您服務，有任何想了解的配備細節隨時跟我說！」並於適當距離保持標準站姿專注待命，不打斷顧客體驗。',
+            warn: '嘴上說好沒問題，隨即轉身走回接待櫃檯跟其他同事大聲聊天並低頭滑手機，讓{C}在車內招手了兩次都沒有第一時間察覺前來協助。',
+            trap: '微微皺眉語帶質疑說：「{C}，您自己坐進去看其實看不太出我們的進口安全跟底盤重點啦，還是直接站出來聽我照著型錄講解會比較清楚！」',
+            exp: '【SSI 2-1 & 服務展現 4】尊重顧客選擇先自行體驗的意願，態度親切專注待命，絕不否定、催促或冷落顧客。'
           }
         ]
       },
       {
-        slot: 7, stage: 2, cat: 'ssi10', ssiCode: '2-2 & 2-3 探究動機與整理歸納', spiritId: 2, spiritTag: '精神二 / 展現4', carTag: '需求探詢與確認',
+        slot: 7, stage: 2, drill: 'drill_greet', ssiCode: '2-2 & 2-3 探究動機與整理歸納', spiritId: 2, spiritTag: '精神二 / 展現4', carTag: '需求探詢與確認',
         variants: [
           {
             vid: 'S07-A', avatar: '🔧', persona: '開著十幾年舊車的{C}',
             context: '互動中你探詢{C}的購車因素，{C}分享了換車原因，你需要進行歸納確認。',
             dialogue: '「我原本那台老車最近冷氣跟水箱常出毛病，進廠修車都沒車接送小孩，加上每天跑市區油錢跟稅金也很重。」',
-            gold: '「{C}，您有提到舊車現在經常需要維修，會面臨沒車可用跟修車的麻煩，這一定非常不便！而且換新車您特別在意省油、低稅金跟家庭用車可靠性，接下來我會針對您在意的部分為您詳細說明！」',
-            warn: '只回一句「喔了解，那我帶你看車」，完全沒有整理歸納{C}剛剛說的痛點。',
-            trap: '調侃說：「老車本來就這樣啊，你早該換車了，修車錢都能買半台新車了！」',
+            gold: '「{C}，您提到舊車現在經常需要維修，會面臨沒車可用跟修車的麻煩，這一定非常不便！而且換新車您比較在意省油與低稅金，我會針對您在意的部分詳細說明！」',
+            warn: '「原來是這樣喔，了解了解！那我們SUZUKI的車都很省油又耐用，您不用擔心，我現在就直接帶您去看一下我們這個月賣得最好的主力車款規格！」',
+            trap: '笑著調侃顧客說：「老車開十幾年本來就是這樣啊，修車錢都能買半台新車了，您早就該換車啦，再繼續修下去根本是在浪費錢而已！」',
             exp: '【SSI 2-2、2-3 & 服務展現 4】探究舊車不便、再購因素與在意點後，必須「整理歸納顧客回應並進行確認」，展現同理心且杜絕任何調侃負向用語。'
           },
           {
             vid: 'S07-B', avatar: '👶', persona: '剛迎接新生兒的{C}',
-            context: '{C}原本開雙門小車，因為家裡剛添了寶寶而前來賞車。',
+            context: '{C}原本開雙門小車，因為家裡剛添了寶寶而前來展間賞車。',
             dialogue: '「因為剛生小寶寶，原本的小車後座太擠又不好裝安全座椅，所以想換一台空間好用又安全的車。」',
-            gold: '「恭喜{C}！歸納您這次換車的核心需求，主要是為了寶寶安裝安全座椅的後座便利性、全家人出遊的空間機能，以及完整的主被動安全防護，對嗎？我立刻為您配對最適合的車型！」',
-            warn: '「生小孩很花錢耶，那你預算應該不高吧？我直接介紹最便宜的給你。」',
-            trap: '「安全座椅每台車都能裝啦，不用特別挑，先看外型喜不喜歡就好。」',
+            gold: '「恭喜{C}！歸納您這次換車的核心動機，主要是為了寶寶安裝安全座椅的後座便利性、全家人出遊空間與完整主被動安全，對嗎？我立刻為您配對車型！」',
+            warn: '「生小孩養家確實很花錢耶，那您這次換車的預算應該抓得比較緊吧？沒關係，我直接帶您去看我們全車系入門價格最便宜的那一台車就好！」',
+            trap: '「其實每台車的後座都裝得下兒童安全座椅啦，不用特別為了小孩挑空間，買車還是先看外型顏色自己喜不喜歡比較重要！」',
             exp: '【SSI 2-2 & 2-3】精準捕捉「家庭成員增加（再購因素）」與「安全空間在意點」，口頭整理歸納並向顧客確認共識後再推薦車型。'
           }
         ]
       },
       {
-        slot: 8, stage: 2, cat: 'spec12', ssiCode: '2-4 生活情境化介紹 (SWIFT)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'SWIFT',
+        slot: 8, stage: 2, drill: 'drill_spec', ssiCode: '2-4 生活情境化介紹 (SWIFT)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'SWIFT',
         variants: [
           {
             vid: 'S08-A', avatar: '⛽', persona: '每天市區通勤 50 公里的{C}',
             context: '{C}最在意每年牌照燃料稅金級距以及日常上下班油耗表現。',
             dialogue: '「我每天通勤來回快 50 公里，最在意每年繳的稅金跟省不省油，這台 SWIFT 是幾 c.c.？油電是哪一種？一公升跑多少？」',
-            gold: '「{C}，SWIFT 採用 1,197 c.c. 直列三缸引擎，剛好落在 1,200 c.c. 以下最省牌照燃料稅級距！搭配 12V 鋰離子輕油電與模擬 7 速 CVT，能源效率 1 級，平均油耗高達 24.5 km/L（非市區更達 25.52 km/L），每天通勤幫您大幅省下養車開銷！」',
-            warn: '「它是 1,197 c.c. 三缸引擎、81 匹馬力、11 公斤米扭力、油箱 37 公升、車重 945 公斤，規格表在這裡您自己看。」',
-            trap: '「它是 1,462 c.c. 四缸渦輪搭配 48V 輕油電，平均油耗 19.1 km/L，稅金跟 1.5 升一樣。」',
-            exp: '【SSI 2-4 & SWIFT 規格】SWIFT 為 1,197 c.c. 直列 3 缸（1,200c.c.以下稅金級距）、12V 鋰離子電池（2.19kW/33.6Nm）、81ps/11kgm、油箱 37L、平均油耗 24.5 km/L（1級能效）。'
+            gold: '「{C}，SWIFT 採用 1,197 c.c. 直列三缸引擎，剛好落在 1,200 c.c. 以下最省稅金級距！搭配 12V 鋰離子輕油電與模擬七速 CVT，平均油耗高達 24.5 km/L（1級能效）！」',
+            warn: '「{C}，SWIFT 採用 1,462 c.c. 直列四缸引擎，搭配 48V 輕油電系統與六速自排變速箱，能源效率為一級，平均油耗測試值達到 19.1 km/L，市區通勤非常省油！」',
+            trap: '「{C}，SWIFT 採用 1,373 c.c. 渦輪增壓引擎，雖然每年牌照燃料稅金高了一級，但動力有 110 匹馬力，而且市區平均油耗依然可以跑到 25.52 km/L 非常省油！」',
+            exp: '【SSI 2-4 & SWIFT 規格】SWIFT 為 1,197 c.c. 直列 3 缸（1,200c.c.以下稅金級距）、12V 鋰離子輕油電、81 ps / 11 kgm、CVT（模擬7速）、平均油耗 24.5 km/L（1級能效）、油箱 37 L。'
           },
           {
             vid: 'S08-B', avatar: '🅿️', persona: '住家在狹窄老街巷弄的{C}',
-            context: '{C}每天都要在狹窄巷弄會車、停地下室陡坡停車場，也很怕冬天早上座椅冰冷。',
+            context: '{C}每天都要在狹窄巷弄會車、停地下室陡坡停車場，也很關心停車雷達配置。',
             dialogue: '「我家巷子超窄會車很緊張，公司地下停車場取票口又在很陡的斜坡上，這台 SWIFT 好開嗎？停車雷達是前後都有嗎？」',
-            gold: '「{C}，SWIFT 最小迴轉半徑只有 4.8 公尺，巷弄會車一把就過！在陡坡取票口踩煞車時，HHC 斜坡起步輔助會幫您穩住車身不後滑；倒車有 CCD 倒車顯影與後四向停車雷達（僅後方雷達），冬天還有正/副駕駛加熱座椅！」',
-            warn: '「SWIFT 迴轉半徑 4.8 公尺很好停，而且前後都有配置停車雷達，但沒有斜坡起步輔助喔。」',
-            trap: '「SWIFT 車長 4 米 3，迴轉半徑 5.4 公尺，需要多轉兩把才能進巷子。」',
-            exp: '【SSI 2-4 & SWIFT 規格】SWIFT 車長 3,860mm、軸距 2,450mm、最小迴轉半徑 4.8m、行李箱 265L，配備 HHC 斜坡起步、CCD 倒車顯影、後四向停車雷達（僅後方雷達）與正/副駕駛加熱座椅。'
+            gold: '「{C}，SWIFT 車長 3,860 mm、最小迴轉半徑只有 4.8 公尺，巷弄會車一把過！陡坡取票有 HHC 斜坡起步防後滑，倒車則有 CCD 倒車顯影與後四向停車雷達（無前雷達）！」',
+            warn: '「{C}，SWIFT 最小迴轉半徑只有 4.8 公尺，巷弄會車非常輕鬆！陡坡取票時有 HHC 斜坡起步防後滑，停車時更配備 360 度環景顯影系統以及前後共八顆停車雷達！」',
+            trap: '「{C}，SWIFT 車長為 4,170 mm、最小迴轉半徑 5.2 公尺，在老街巷弄會車可能需要多轉兩把，且因為是都會入門小車，並沒有配置斜坡起步輔助與倒車顯影！」',
+            exp: '【SSI 2-4 & SWIFT 規格】SWIFT 車長 3,860 mm、最小迴轉半徑 4.8 m，具備 HHC 斜坡起步輔助、CCD 倒車顯影與後四向停車雷達（僅後方雷達，無前雷達、無 360 環景）。'
           }
         ]
       },
       {
-        slot: 9, stage: 2, cat: 'spec12', ssiCode: '2-4 生活情境化介紹 (SX4 S-CROSS)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'SX4 S-CROSS 2WD',
+        slot: 9, stage: 2, drill: 'drill_spec', ssiCode: '2-4 生活情境化介紹 (SX4 S-CROSS)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'SX4 S-CROSS 2WD',
         variants: [
           {
             vid: 'S09-A', avatar: '🌡️', persona: '常載家人長途出遊的{C}',
             context: '{C}與另一半對冷氣溫度感受不同，也關心 1.4 渦輪休旅的動力與油耗表現。',
             dialogue: '「我怕熱但太太怕冷，每次開冷氣都要吵架；另外這台 SX4 S-CROSS 2WD 滿載家人爬高速公路林口坡夠力嗎？油耗表現如何？」',
-            gold: '「{C}，SX4 S-CROSS 2WD 標配『自動雙區恆溫空調（附粉塵過濾）』，您跟太太左右溫度各自獨立調整！動力搭載 1,373 c.c. 1.4L BOOSTERJET 渦輪輕油電，在 2,000～2,500 轉就能爆發 23.97 kgm 強勁扭力，滿載爬坡超輕鬆，平均油耗更達 19.1 km/L（1級能效）！」',
-            warn: '「它有 1.4 渦輪 110.02 匹馬力，不過冷氣是單區恆溫空調，而且只有後輪驅動。」',
-            trap: '「它是 2.0 自然進氣引擎配 CVT 變速箱，平均油耗 14.5 km/L。」',
-            exp: '【SSI 2-4 & SX4 S-CROSS 2WD 規格】1,373 c.c. 渦輪（110.02ps/4,400rpm、23.97kgm/2,000~2,500rpm）＋鋰離子電池（12.22kW/49.8Nm）、6速自排、前輪驅動 2WD、自動雙區恆溫空調、油耗 19.1 km/L（1級）。'
+            gold: '「{C}，SX4 S-CROSS 2WD 標配自動雙區恆溫空調，左右溫度獨立調整！動力採 1,373 c.c. 1.4L 渦輪（110.02 ps / 23.97 kgm）配六速自排，爬坡超輕鬆且油耗達 19.1 km/L！」',
+            warn: '「{C}，SX4 S-CROSS 2WD 標配自動雙區恆溫空調，左右溫度獨立調整！動力採 1,462 c.c. 四缸渦輪（102 ps / 13.3 kgm）配四速自排，爬坡輕鬆且平均油耗達 14.5 km/L！」',
+            trap: '「{C}，SX4 S-CROSS 2WD 標配單區自動恆溫空調，冷氣風量非常強勁！動力則為 1,373 c.c. 渦輪增壓搭配 CVT 無段變速箱，平均油耗表現為 17.4 km/L（二級能效）！」',
+            exp: '【SSI 2-4 & SX4 S-CROSS 2WD 規格】1,373 c.c. 1.4L BOOSTERJET 渦輪（110.02 ps / 23.97 kgm）、6速自排、油箱 47 L、平均油耗 19.1 km/L（1級能效），標配自動雙區恆溫空調。'
           },
           {
             vid: 'S09-B', avatar: '🏢', persona: '常停百貨公司機械窄車位的{C}',
-            context: '{C}經常需要停進百貨公司狹窄車位，很在意停車輔助視野與後座空間。',
-            dialogue: '「這台車長 4 米 3，我常停百貨公司地下室很窄的柱邊車位，停車好抓距離嗎？後座家人坐長途椅背可以調嗎？」',
-            gold: '「{C}，停窄車位時您只要看中控 9 吋多功能觸控螢幕，SX4 S-CROSS 2WD 標配『360 度環景顯影系統』與『前後停車雷達』，車身四周死角一目了然！而且軸距達 2,600 mm，皮椅後座還具備『可調式椅背』與 6/4 分離傾倒，家人長途乘坐超放鬆！」',
-            warn: '「它只有基本的 CCD 倒車顯影，沒有 360 度環景，後座椅背也是固定不能調整的。」',
-            trap: '「它有自動停車輔助系統，你只要放開方向盤車子就會自己停進去。」',
-            exp: '【SSI 2-4 & SX4 S-CROSS 2WD 規格】車身 4,305×1,785×1,585mm、軸距 2,600mm、迴轉半徑 5.4m，標配 9 吋螢幕、360度環景顯影、前後停車雷達、皮椅及後座可調式椅背。'
+            context: '{C}經常需要停進百貨公司狹窄車位，很在意車身尺碼與停車輔助視野。',
+            dialogue: '「這台車長 4 米 3，我常停百貨公司地下室很窄的柱邊車位，停車好抓距離嗎？安全輔助配備完整嗎？」',
+            gold: '「{C}，停窄車位時這台標配 360 度環景顯影系統與前/後停車雷達，車身四周死角一目了然！同時全車標配 ACC、BSM、DSBS II、LKA 與六具氣囊，守護全家最安心！」',
+            warn: '「{C}，這台車長 4,305 mm、軸距 2,600 mm，停車時標配基本 CCD 倒車鏡頭顯影與後方四向雷達（無前雷達與環景），安全上則配備 ACC、BSM、DSBS II 與六具氣囊！」',
+            trap: '「{C}，這台車長 4,170 mm、軸距 2,500 mm，標配自動停車輔助系統，只要打入倒車檔放開方向盤就能自動停入窄車位，不過主動安全僅有定速巡航無 ACC 跟車！」',
+            exp: '【SSI 2-4 & SX4 S-CROSS 2WD 規格】車長 4,305 mm、軸距 2,600 mm、最小迴轉半徑 5.4 m，標配 360度環景顯影、前/後停車雷達、ACC、BSM、DSBS II、LKA 與 6 氣囊。'
           }
         ]
       },
       {
-        slot: 10, stage: 2, cat: 'spec12', ssiCode: '2-4 生活情境化介紹 (VITARA S ALLGRIP)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'VITARA S ALLGRIP',
+        slot: 10, stage: 2, drill: 'drill_spec', ssiCode: '2-4 生活情境化介紹 (VITARA S ALLGRIP)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'VITARA S ALLGRIP',
         variants: [
           {
             vid: 'S10-A', avatar: '🏕️', persona: '熱愛高山露營的{C}',
             context: '{C}平日在市區停車不想買超過 4 米 2 的大車，假日又常跑山區碎石與陡坡營地。',
             dialogue: '「我們家車位比較短，希望車長不要超過 4 米 2，但假日露營常遇到濕滑草地或碎石陡下坡，這台 VITARA S ALLGRIP 應付得來嗎？」',
-            gold: '「{C}，這完全為您量身打造！VITARA S ALLGRIP 車長僅 4,170 mm（迴轉半徑 5.2m）市區超好停；上山露營時搭載『ALLGRIP SELECT 適時智慧型四輪傳動』，遇到碎石陡下坡開啟『HDC 斜坡緩降控制』，系統會自動幫您穩控車速下坡，不用一直猛踩煞車！」',
-            warn: '「它車長 4,305 mm，是前輪驅動設計，不過有配 360 度環景跟雙區恆溫空調。」',
-            trap: '「它是加力箱分時四驅配三連桿剛性軸，平常在市區開只能用後輪驅動。」',
-            exp: '【SSI 2-4 & VITARA S ALLGRIP 規格】車長 4,170×1,775×1,600mm、軸距 2,500mm、迴轉半徑 5.2m，搭載 1.4L 渦輪（110.02ps/23.97kgm）、ALLGRIP SELECT 四驅與 HDC 斜坡緩降控制。'
+            gold: '「{C}，VITARA S ALLGRIP 車長僅 4,170 mm（迴轉半徑 5.2 m）市區超好停！上山搭載 ALLGRIP SELECT 適時智慧型四輪傳動，遇碎石陡下坡開啟 HDC 陡坡緩降就能穩控車速！」',
+            warn: '「{C}，VITARA S ALLGRIP 車長 4,305 mm（迴轉半徑 5.4 m），上山搭載 ALLGRIP PRO 分時四輪傳動與加力箱，遇到碎石陡下坡開啟 HDC 陡坡緩降控制就能自動穩控車速！」',
+            trap: '「{C}，VITARA S ALLGRIP 車長 4,170 mm 採用前輪驅動設計，不過因為搭載 1.4 升渦輪引擎與六速自排變速箱，在泥濘濕滑草地爬坡時完全不需要四輪傳動也很夠用！」',
+            exp: '【SSI 2-4 & VITARA S ALLGRIP 規格】車長 4,170 mm、軸距 2,500 mm、最小迴轉半徑 5.2 m，搭載 1.4L 渦輪（110.02 ps / 23.97 kgm）、ALLGRIP SELECT 四驅與 HDC 陡坡緩降。'
           },
           {
             vid: 'S10-B', avatar: '⚖️', persona: '比較 VITARA 與 S-CROSS 的{C}',
             context: '{C}發現兩款 1.4 渦輪動力數據一樣，詢問直上 VITARA S ALLGRIP 的配備差異。',
             dialogue: '「我看 VITARA S ALLGRIP 跟 S-CROSS 都是 1.4 渦輪 110.02 匹、23.97 公斤米，那 VITARA 也有雙區恆溫空調跟 360 度環景顯影嗎？」',
-            gold: '「{C}您看得很仔細！兩台動力相同但配備定位不同：VITARA S ALLGRIP 專注全地形機能，搭載『ALLGRIP 四輪傳動』與『HDC 陡坡緩降』，座椅為質感『麂皮座椅』，配備『自動恆溫空調（單區）』與『CCD 倒車鏡頭顯影』；雙區恆溫與 360 環景則是 SX4 S-CROSS 的專屬配備喔！」',
-            warn: '「沒錯，VITARA 同時擁有 ALLGRIP 四驅、雙區恆溫空調跟 360 度環景顯影，配備全滿！」',
-            trap: '「VITARA 沒有恆溫空調也沒有倒車顯影，全車系只有 S-CROSS 才有。」',
-            exp: '【SSI 2-4 & 雙車精準比較】VITARA S ALLGRIP 為單區自動恆溫、麂皮座椅、CCD 倒車鏡頭顯影、ALLGRIP 四驅與 HDC；S-CROSS 為雙區恆溫、皮椅、360 環景。精準區隔才能避免交車糾紛。'
+            gold: '「{C}，兩台動力相同但定位互補：VITARA S ALLGRIP 主打全地形機能，配 ALLGRIP 四驅、HDC 陡坡緩降、麂皮座椅、單區自動恆溫空調與 CCD 倒車鏡頭顯影（無 360 環景）！」',
+            warn: '「{C}，兩台動力相同且配備完全一致：VITARA S ALLGRIP 除了擁有 ALLGRIP 四輪傳動與 HDC 陡坡緩降之外，也同樣標配自動雙區恆溫空調以及 360 度環景顯影系統！」',
+            trap: '「{C}，VITARA S ALLGRIP 因為把成本全放在四輪傳動系統上，所以車內冷氣改為傳統手動旋鈕空調，且全車系都沒有配置倒車顯影鏡頭與主動車距巡航系統！」',
+            exp: '【SSI 2-4 & 雙車精準比較】VITARA S ALLGRIP 為單區自動恆溫空調、麂皮座椅、CCD 倒車鏡頭顯影（無360環景）、ALLGRIP 四驅與 HDC；S-CROSS 則為雙區恆溫與 360 環景。'
           }
         ]
       },
       {
-        slot: 11, stage: 2, cat: 'spec12', ssiCode: '2-4 生活情境化介紹 (e VITARA)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'e VITARA',
+        slot: 11, stage: 2, drill: 'drill_spec', ssiCode: '2-4 生活情境化介紹 (e VITARA)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'e VITARA',
         variants: [
           {
             vid: 'S11-A', avatar: '⚡', persona: '關注純電續航與充電規格的{C}',
             context: '{C}正在比較 e VITARA 2WD 與 ALLGRIP-e 四驅版，並擔心老家沒有充電樁。',
             dialogue: '「純電 e VITARA 的 2WD 跟 ALLGRIP-e 動力跟續航差多少？回南部透天老家沒有快充樁能用一般 110V 插座充電嗎？快充是哪種接頭？」',
-            gold: '「{C}，2WD 採前單馬達 128.0 kW（192.5 Nm）、NEDC 續航 516 公里（7.6 km/kWh）；ALLGRIP-e 多了後軸 47.6 kW 馬達組成電子四驅、續航 444 公里。回老家可直接用隨車標配的『110V 行動充電線組』補電，慢充為 AC Type 1 (J1772)，快充則是台灣主流 DC CCS 1！」',
-            warn: '「2WD 續航 516 公里、快充是歐規 CCS 2，而且家裡一般 110V 插座無法充電。」',
-            trap: '「兩款動力與續航完全相同都是 444 公里，快充是日規 CHAdeMO 規格。」',
-            exp: '【SSI 2-4 & e VITARA 規格】2WD（128.0kW/192.5Nm，NEDC 516km）vs ALLGRIP-e（前128.0kW+後47.6kW/113.9Nm，NEDC 444km）；AC Type 1 (J1772)、DC CCS 1，並標配 110V 行動充電線組。'
+            gold: '「{C}，2WD 採前單馬達 128.0 kW、NEDC 續航 516 公里；ALLGRIP-e 多後軸 47.6 kW 馬達、續航 444 公里。回老家可用隨車標配 110V 行動充電線，快充為 DC CCS 1！」',
+            warn: '「{C}，2WD 採前單馬達 128.0 kW、NEDC 續航 516 公里；ALLGRIP-e 多後軸 47.6 kW 馬達、續航 444 公里。快充為歐規 DC CCS 2 規格，且無法使用一般 110V 插座充電！」',
+            trap: '「{C}，2WD 續航 444 公里、ALLGRIP-e 續航 516 公里（因四驅動能回收較強），慢充採用歐規 Type 2 接頭，快充則採用日規 CHAdeMO 規格，需另購轉接頭才能充電！」',
+            exp: '【SSI 2-4 & e VITARA 規格】2WD（128.0kW/192.5Nm，NEDC 516km / 7.6km/kWh）vs ALLGRIP-e（前128.0kW+後47.6kW，NEDC 444km / 6.6km/kWh）；AC Type 1(J1772)、DC CCS 1，標配 110V 充電線組。'
           },
           {
             vid: 'S11-B', avatar: '🎶', persona: '重視後座空間與座艙享受的{C}',
             context: '{C}一家五口週末常長途旅行，非常在意後座變化性、音響與主被動安全。',
             dialogue: '「我們全家五口常長途出遊，e VITARA 後座空間夠大、椅背能調嗎？車內音響跟氣囊有幾顆？」',
-            gold: '「{C}，e VITARA 擁有全車系最長的 2,700 mm 軸距！後座支援 4/2/4 分離傾倒，且具備『椅背角度可調與前後滑移』機能；全車標配玻璃車頂、12 色氣氛燈、8.1 聲道 Infinity 音響、Qi 無線充電、前座加熱椅，更配備含駕駛座膝部在內的 7 具 SRS 氣囊與 MCB 二次碰撞後預煞！」',
-            warn: '「軸距 2,500 mm，後座只能 6/4 分離傾倒不能前後滑移，全車有 6 具氣囊。」',
-            trap: '「它是 4 人座設定，中間不能坐人，也沒有後座出風與安全座椅固定裝置。」',
-            exp: '【SSI 2-4 & e VITARA 規格】軸距 2,700mm、後座 4/2/4 分離可傾倒＋椅背角度可調/前後滑移、8.1 聲道 Infinity 音響、玻璃車頂、Qi 無線充電、7SRS 氣囊（含駕駛座膝部）、MCB 二次碰撞後預煞。'
+            gold: '「{C}，e VITARA 擁有全車系最長 2,700 mm 軸距，後座支援 4/2/4 分離傾倒且椅背可調與前後滑移！更標配玻璃車頂、8.1 聲道 Infinity 音響、Qi 無線充電與 7 具氣囊！」',
+            warn: '「{C}，e VITARA 軸距為 2,500 mm，後座採用 6/4 分離可傾倒設計（椅背角度固定不可前後滑移），車內標配六支揚聲器音響系統、前座加熱座椅以及全車六具安全氣囊！」',
+            trap: '「{C}，e VITARA 採用標準四人座獨立座椅設計，中間沒有安全帶不能坐人，不過配備了全景電動開啟天窗、雙區恆溫空調以及全車四具基本安全氣囊！」',
+            exp: '【SSI 2-4 & e VITARA 規格】軸距 2,700 mm、5人座、後座 4/2/4 分離＋椅背可調/前後滑移、玻璃車頂、後座隱私玻璃、8.1聲道 Infinity 音響、Qi 無線充電、前座加熱、360環景、7氣囊(含駕駛座膝部)。'
           }
         ]
       },
       {
-        slot: 12, stage: 2, cat: 'spec12', ssiCode: '2-4 生活情境化介紹 (JIMNY GLX & CARRY)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'JIMNY GLX / CARRY',
+        slot: 12, stage: 2, drill: 'drill_spec', ssiCode: '2-4 生活情境化介紹 (JIMNY GLX & CARRY)', spiritId: 2, spiritTag: '精神二 / 展現3,4', carTag: 'JIMNY GLX / CARRY',
         variants: [
           {
             vid: 'S12-A', avatar: '🏔️', persona: '想買 JIMNY GLX 兼顧通勤與越野的{C}',
             context: '{C}詢問 JIMNY GLX 的動力傳動、乘坐人數以及高速主動安全配備。',
             dialogue: '「這台 JIMNY GLX 是幾速變速箱、坐幾個人？跑高速公路時有 ACC 跟車道維持置中嗎？泥巴跑完大燈髒了怎麼辦？」',
-            gold: '「{C}，JIMNY GLX 是 4 人座設定，1,462 c.c. 四缸配 4 速自排與 ALLGRIP PRO 分時四驅（含 4H/4L 加力箱與三連桿剛性軸），越野泥濘後可直接用標配的『頭燈清洗器』沖洗大燈！高速有 ACC 主動車距巡航與 LDWS/LDP 車道偏離警示輔助，但為了保留純粹越野路感，它沒有配置 LKA 車道置中喔！」',
-            warn: '「它是 5 人座配 6 速自排，有全套 ACC 加 LKA 車道置中與 BSM 盲點偵測。」',
-            trap: '「它沒有頭燈清洗器，也沒有任何主動跟車與車道偏離輔助系統。」',
-            exp: '【SSI 2-4 & JIMNY GLX 規格】4 人座、1,462 c.c.（102ps/13.3kgm）、4速自排、ALLGRIP PRO 加力箱（4H:1.320/4L:2.644）、頭燈清洗器；具備 ACC、DSBS II、LDWS/LDP、HDC，但無 LKA、無 BSM/RCTA。'
+            gold: '「{C}，JIMNY GLX 為 4 人座、1,462 c.c. 配 4 速自排與 ALLGRIP PRO 加力箱（4H/4L），大燈配有頭燈清洗器！高速有 ACC 與 LDWS/LDP 車道偏離輔助，但無 LKA 車道置中！」',
+            warn: '「{C}，JIMNY GLX 為 5 人座、1,462 c.c. 配 6 速自排與 ALLGRIP 智慧四驅，大燈配有頭燈清洗器！高速更標配全套 Level 2 功能，同時具備 ACC 主動跟車與 LKA 車道置中！」',
+            trap: '「{C}，JIMNY GLX 因為是純粹硬派越野車，全車僅配置傳統機械式手搖車窗與定速巡航，並沒有配備 ACC 主動車距巡航、DSBS II 煞車輔助與任何車道偏離警示系統！」',
+            exp: '【SSI 2-4 & JIMNY GLX 規格】4人座、1,462 c.c.（102ps/13.3kgm）、4速自排、加力箱（4H:1.320/4L:2.644）、三連桿剛性軸、頭燈清洗器；具備 ACC、DSBS II、LDWS/LDP、HHC/HDC，但無 LKA、無 360 環景。'
           },
           {
             vid: 'S12-B', avatar: '🚚', persona: '經營工程行的頭家{C}',
             context: '{C}想了解 CARRY 貨台尺寸、合法載重、用油油耗以及雨天載重安全性。',
             dialogue: '「我常載冷氣機與長鋁梯跑工地，CARRY 貨台多大、載多重？加柴油還是汽油？雨天載重下坡安不安全？」',
-            gold: '「{C}，CARRY 貨台長 2,565 mm、寬 1,660 mm，最大載重 915 公斤（22 處繩鉤方便綁貨），加無鉛汽油（油箱 43 L）、5 速手排，平均油耗 14.7 km/L（1級能效）！雨天載重跑工地更標配『VSF 車輛穩定電子控制（含翻覆性控制）』、『EDC 引擎拖曳控制』、ABS 與雙前座氣囊！」',
-            warn: '「貨台長 2,565 mm、載重 915 公斤，加無鉛汽油，但商用車沒有氣囊與車身穩定系統。」',
-            trap: '「這台加超級柴油、油箱 60 公升、4 速自排，最大載重 1,500 公斤。」',
-            exp: '【SSI 2-4 & CARRY 規格】貨台 2,565×1,660mm、載重 915kg/空車 1,095kg/總重 2,010kg、1,462c.c. 5MT、無鉛汽油 43L、14.7km/L（1級）、22處繩鉤、雙氣囊、ABS、VSF（含翻覆性控制）、EDC。'
+            gold: '「{C}，CARRY 貨台長 2,565 mm、寬 1,660 mm，載重 915 kg（22 處繩鉤），加無鉛汽油（43 L）配 5 速手排，油耗 14.7 km/L（1級）！更標配雙氣囊、ABS、EDC 與 VSF 翻覆控制！」',
+            warn: '「{C}，CARRY 貨台長 2,205 mm、寬 1,470 mm，最大載重 1,095 kg（22 處繩鉤），加無鉛汽油（43 L）配 4 速自排，平均油耗 14.7 km/L！安全配備則有雙前座氣囊與 ABS！」',
+            trap: '「{C}，CARRY 貨台長 2,565 mm、載重 915 kg，採用 1.5 升渦輪增壓柴油引擎（油箱 60 公升），不過商用貨車講求耐操好保養，全車並沒有配置安全氣囊與車身穩定系統！」',
+            exp: '【SSI 2-4 & CARRY 規格】貨台長 2,565 mm / 寬 1,660 mm、載重 915 kg（空車 1,095 kg / 總重 2,010 kg）、1,462 c.c. 5速手排、無鉛汽油 43 L、油耗 14.7 km/L（1級）、22處繩鉤、雙氣囊、ABS、EDC、VSF(含翻覆性控制)。'
           }
         ]
       },
       {
-        slot: 13, stage: 2, cat: 'ssi10', ssiCode: '2-5 探詢顧客購買背景', spiritId: 2, spiritTag: '精神二 / 展現3', carTag: '車色、購車時程與競品',
+        slot: 13, stage: 2, drill: 'drill_spec', ssiCode: '2-5 探詢顧客購買背景', spiritId: 2, spiritTag: '精神二 / 展現3', carTag: '車色、購車時程與競品',
         variants: [
           {
             vid: 'S13-A', avatar: '🎨', persona: '對車型點頭認同的{C}',
             context: '介紹完生活情境賣點後，你需要探詢{C}的購買決策相關背景資訊。',
-            dialogue: '「聽起來這台車真的很符合我平常的用車習慣！」',
+            dialogue: '「聽起來這台車的空間跟安全配備真的很符合我平常的用車習慣！」',
             gold: '「很高興這台車符合您的期待！請問{C}目前偏好的車色是哪一種？預計大約什麼時候想交車用車呢？另外最近是否也有同時參考其他品牌的車款可以一起交流？」',
-            warn: '直接拿出訂購單催促：「既然喜歡那現在馬上刷卡下訂，車色我們庫存剩什麼就拿什麼！」',
-            trap: '批評競品：「你千萬不要去看隔壁牌子，他們變速箱很容易壞又沒我們安全！」',
+            warn: '「很高興這台車符合您的期待！既然這麼喜歡，那我們現在直接到商談桌刷卡填寫訂購單，車色部分因為船期很緊，我們庫存目前剩什麼顏色您就先選什麼顏色！」',
+            trap: '「這台車絕對比隔壁國產競品好太多了！您千萬不要再去比較其他品牌，別家變速箱很容易出問題而且鈑金又薄，今天直接跟我們下訂最划算！」',
             exp: '【SSI 2-5 & 服務展現 3、4】須主動探詢「車色、購車時間、考量競品」等決策背景；談及競品時應針對顧客需求客觀分析，嚴禁批評或詆毀他牌。'
           },
           {
             vid: 'S13-B', avatar: '🗓️', persona: '預計下個月想牽新車的{C}',
-            context: '{C}表示正在比較兩台同級車，希望下個月底前能交車去環島。',
-            dialogue: '「我們預計下個月底前要交車全家去環島，喜歡亮眼一點的雙色車身，最近也在看另一台國產小休旅。」',
-            gold: '「太棒了！環島旅行非常適合這台車！針對您喜歡的雙色車身（例如 JIMNY 提供黃黑、米黑、藍黑 Two-tone），我馬上幫您確認下個月底前的船期與配額，同時也針對您比較的國產車款在進口安全與稅金油耗上為您做客觀比較！」',
-            warn: '「下個月就要交車太趕了啦，隨便挑個白色比較快，別家國產車根本不能比。」',
-            trap: '「你先去別家問完最低價再回來找我，不然我現在講再多也沒用。」',
-            exp: '【SSI 2-5 & 服務展現 3】掌握車色偏好、交車時程（下個月底環島）與競品資訊後，緊扣顧客需求提供精準配額與客觀價值對比。'
+            context: '{C}表示正在比較兩台同級車，希望下個月底前能交車去環島，偏好耐髒或雙色車身。',
+            dialogue: '「我們預計下個月底前要交車全家去環島，CARRY 或休旅車都有耐髒車色嗎？最近也在看另一台同級車。」',
+            gold: '「太棒了！我馬上為您確認下個月底前的船期與配額（像 CARRY 提供白、銀、黑三色，銀色最耐髒），同時也針對您比較的同級車款在進口安全與稅金上為您客觀對比！」',
+            warn: '「下個月底就要交車時間太趕了啦，進口車船期都很難說，我建議您不要挑車色隨便選白色最快，而且另一台同級車毛病很多根本不用浪費時間去比較！」',
+            trap: '「您先去把另一台同級車的最低現金折讓單問出來再拿回來給我看，不然現在跟您講再多配備跟車色差異也沒用，我們這行都是看價格決定的！」',
+            exp: '【SSI 2-5 & 服務展現 3】掌握車色偏好、交車時程與競品資訊後，緊扣顧客需求提供精準車色（如 CARRY 白/銀/黑）與客觀價值對比。'
           }
         ]
       },
       {
-        slot: 14, stage: 2, cat: 'ssi10', ssiCode: '2-6 主動邀請體驗與預約', spiritId: 2, spiritTag: '精神二 / 展現6', carTag: '試乘邀約與攜帶駕照提醒',
+        slot: 14, stage: 2, drill: 'drill_greet', ssiCode: '2-6 主動邀請體驗與預約', spiritId: 2, spiritTag: '精神二 / 展現6', carTag: '試乘邀約與攜帶駕照提醒',
         variants: [
           {
             vid: 'S14-A', avatar: '🔑', persona: '猶豫是否要試開看看的{C}',
             context: '了解購買背景後，你需要主動邀請{C}進行動態體驗並安排確切時間。',
             dialogue: '「規格聽起來是不錯，但沒實際開過還是有點不確定路感跟視野。」',
-            gold: '「{C}，車子一定要親自開過最準！我現在就幫您查詢試乘車排程進行預約登記，您今天方便直接體驗嗎？如果您想改約這週末來試乘，也貼心提醒您當天記得攜帶有效汽車駕照喔！」',
-            warn: '「對啊，那您回家考慮一下，之後想試乘的話再打電話到營業所預約。」',
-            trap: '「我們試乘車今天剛好洗車不方便開，您直接看展示車坐坐看感覺就一樣了。」',
+            gold: '「{C}，車子一定要親自開過最準！我現在就幫您查詢試乘車排程進行預約登記，您今天方便直接體驗嗎？若改約這週末來試乘，也貼心提醒當天記得攜帶駕照喔！」',
+            warn: '「{C}，車子確實要親自開過才準確！您今天先回家跟家人商量好時間，之後隨時想來試乘的時候再直接打電話到我們營業所櫃檯預約試乘車就可以了！」',
+            trap: '「{C}，我們試乘車今天剛好開去加油順便洗車不方便出車，其實展示車的座椅高度跟方向盤握感都一模一樣，您直接坐在展示車裡面體驗感覺就夠準了！」',
             exp: '【SSI 2-6 & 服務展現 6】必須「主動邀請」顧客進行產品動態體驗並依排程進行「預約登記」（當日為佳）；若非當日試乘，務必「提醒顧客攜帶駕照」。'
           },
           {
@@ -965,8 +950,8 @@
             context: '{C}表示今天出門忘記帶皮夾駕照，希望能預約本週六下午來試乘。',
             dialogue: '「我今天剛好沒帶駕照在身上，這週六下午兩點可以過來試乘嗎？」',
             gold: '「沒問題！我立刻為您登記本週六下午兩點的試乘車排程保留時段，也特別貼心提醒{C}，週六前來體驗時記得攜帶您的汽車駕照正本，屆時我們就能直接出發體驗！」',
-            warn: '「好，那週六下午兩點你直接過來吧！」（忘記登記排程，也忘記提醒攜帶駕照）',
-            trap: '「沒帶駕照沒關係，週六直接來開就好，不用看駕照。」',
+            warn: '「沒問題！那這週六下午兩點您直接過來營業所找我就好了，我們現場試乘車很多隨時都有空檔不用特別先登記，到時候直接帶您出去開一圈體驗！」',
+            trap: '「沒帶駕照沒關係啦，反正等一下由我開車載您出去繞一圈，或者在我們營業所後面停車場空地讓您自己開兩圈感受一下油門跟煞車就不用看駕照了！」',
             exp: '【SSI 2-6 主動邀請體驗與預約】依試乘車排程進行「預約登記」，且非當日試乘必須明確「提醒顧客攜帶駕照」。'
           }
         ]
@@ -974,116 +959,116 @@
 
       // ==================== 階段三：產品體驗與動態試乘 (Slot 15 ~ Slot 19) ====================
       {
-        slot: 15, stage: 3, cat: 'ssi10', ssiCode: '3-1 動態體驗表單與駕照安全', spiritId: 3, spiritTag: '精神三 / 展現6,7', carTag: '顧客資料表-動態體驗',
+        slot: 15, stage: 3, drill: 'drill_nego', ssiCode: '3-1 動態體驗表單與駕照安全', spiritId: 3, spiritTag: '精神三 / 展現6,7', carTag: '顧客資料表-動態體驗',
         variants: [
           {
             vid: 'S15-A', avatar: '🪪', persona: '已帶駕照準備試乘的{C}',
             context: '{C}同意今天直接試乘，準備進入「產品體驗」前置作業。',
             dialogue: '「我駕照帶在身上了，現在可以直接上車開出去嗎？」',
-            gold: '積極引導{C}入座並使用品牌規範文件：「太好了！出發前先邀請您填寫這份『顧客資料表-動態體驗』，我幫您影印駕照並為您說明試乘路線與行車安全注意事項，確認無誤後請您在此簽名確認，我們馬上出發！」',
-            warn: '看一眼駕照確認有帶後，直接帶{C}上車出發，心想試乘回來再補填表格跟影印駕照。',
-            trap: '要求{C}把身分證跟駕照押在櫃檯，不填表單也不說明安全規範直接發動上路。',
+            gold: '積極引導{C}入座並使用規範文件：「太好了！出發前先邀請您填寫這份『顧客資料表-動態體驗』，我幫您影印駕照並說明試乘安全注意事項，請您在此簽名確認！」',
+            warn: '確認{C}有攜帶汽車駕照正本後，立即親切引導前往試乘車出發體驗，心想為了節省客戶寶貴時間，等試乘回來後再請客戶補填動態體驗表單與影印駕照即可。',
+            trap: '請{C}先把身分證與汽車駕照正本直接交給櫃檯人員保管，不用填寫任何紙本動態體驗表單也不必說明路線安全規範，直接拿鑰匙帶客戶上車發動上路。',
             exp: '【SSI 3-1 & 服務展現 6、7】出發前必須邀請填寫規範文件「顧客資料表-動態體驗」，執行「試乘者駕照影印」及「說明需注意安全事項」，並由顧客「完成簽名確認」。'
           },
           {
             vid: 'S15-B', avatar: '✍️', persona: '正在填寫動態體驗表的{C}',
             context: '你正在向{C}說明「顧客資料表-動態體驗」並準備影印駕照。',
             dialogue: '「為什麼試乘還要影印駕照跟簽名呢？」',
-            gold: '眼神專注微笑說明：「{C}，這是為了保障您試乘期間的保險權益與行車安全規範，我們會在駕照影本上加註『僅供 SUZUKI 試乘使用』，並為您說明沿途交通與安全注意事項，請您放心簽名確認！」',
-            warn: '「這是公司規定啦，你不簽名影印就不能開，快點簽一簽我們才能出去。」',
-            trap: '「隨便畫個勾就好，駕照不用影印我幫你跳過。」',
-            exp: '【SSI 3-1 & 服務展現 4、7】清楚說明規範文件用途與安全注意事項，態度親切無不耐語氣，確保駕照影印與簽名確認完整落實。'
+            gold: '眼神專注微笑說明：「{C}，這是為了保障您試乘期間的保險權益與行車安全規範，我們會在駕照影本上加註『僅供 SUZUKI 試乘使用』，並為您說明安全注意事項！」',
+            warn: '語氣平淡地回答：「{C}，這是我們總公司稽核統一規定的標準作業流程，每一位來試乘的客人都一定要影印駕照跟簽名，如果不簽名的話系統就沒辦法放行出車。」',
+            trap: '壓低聲音對{C}說：「其實這只是應付公司形式而已啦，您就在簽名欄隨便畫個勾就好，駕照也不用拿出來影印，我直接帶您從後門開出去試乘比較省時間！」',
+            exp: '【SSI 3-1 & 服務展現 4、7】清楚說明規範文件用途與安全注意事項，態度親切無不耐或敷衍語氣，確保駕照影印與簽名確認完整落實。'
           }
         ]
       },
       {
-        slot: 16, stage: 3, cat: 'ssi10', ssiCode: '服務展現 2 不受其他事務干擾', spiritId: 3, spiritTag: '精神三 / 展現2', carTag: '試乘前突發干擾處理',
+        slot: 16, stage: 3, drill: 'drill_nego', ssiCode: '服務展現 2 不受其他事務干擾', spiritId: 3, spiritTag: '精神三 / 展現2', carTag: '試乘前突發干擾處理',
         variants: [
           {
             vid: 'S16-A', avatar: '📲', persona: '剛坐上試乘車副駕旁的{C}',
             context: '剛完成簽名準備帶{C}上車時，展間櫃檯急忙示意有緊急交車鑰匙需要你交接。',
             dialogue: '（同事在試乘區門口急著招手，示意有緊急業務需你立刻確認。）',
-            gold: '先禮貌告知{C}並取得同意：「{C}不好意思，現場有件緊急交車確認需要我處理一下，請問方便借我兩分鐘嗎？我馬上回來帶您出發！」並嚴格於「2 分鐘內」結束，返回時再次致意感謝。',
-            warn: '跟{C}說聲不好意思後離開，結果在櫃檯處理了 7 分鐘才回來。',
-            trap: '一句話都沒解釋直接轉身走掉，讓{C}一個人在試乘車旁乾等。',
+            gold: '先禮貌告知{C}並取得同意：「{C}不好意思，現場有件緊急交車確認需要我處理，請問方便借我兩分鐘嗎？」嚴格於兩分鐘內結束，返回時再次致意感謝久候！',
+            warn: '先禮貌告知{C}並取得同意後前往櫃檯處理，結果因為交車文件細節較多，在櫃檯連續處理了約六分鐘才小跑步返回試乘車旁向顧客點頭示意繼續進行試乘。',
+            trap: '擔心讓{C}知道展間事務繁忙會影響觀感，因此一句話都沒解釋就直接轉身快步走回展間處理，讓{C}一個人在試乘車旁呆站了將近三分鐘不知道發生什麼事。',
             exp: '【服務展現 2｜不受其他事務干擾】如遇突發事件必須中斷時，須「先告知顧客並取得同意」，且突發事件必須於「2 分鐘內」結束，返回時並與顧客致意。'
           },
           {
             vid: 'S16-B', avatar: '☎️', persona: '正在聽你講解試乘車儀表的{C}',
             context: '你在車內向{C}說明試乘操作時，公務手機突然連續響起。',
             dialogue: '（你的手機在口袋裡持續震動響起，{C}停下來看著你。）',
-            gold: '立刻將手機轉為靜音不接聽，全神貫注對{C}微笑說：「不好意思打擾您了，我先專心為您服務，等試乘結束後我再回電！」',
-            warn: '當著{C}的面直接接起電話聊了 4 分鐘貸款進度，讓{C}坐在駕駛座發呆。',
-            trap: '邊講電話邊比手勢叫{C}自己先發動車子開出展間。',
+            gold: '立刻將手機轉為靜音不接聽，全神貫注對{C}微笑說：「不好意思打擾您了，我先專心為您服務，等試乘結束後我再回電！」繼續完整說明安全與儀表操作。',
+            warn: '向{C}點頭說聲不好意思後，當著{C}的面在車內直接接起電話與貸款銀行專員討論另一位客戶的對保進度約四分鐘，讓{C}獨自坐在駕駛座上滑手機等待。',
+            trap: '一邊接起電話講業務，一邊用單手比手勢示意{C}自己先發動引擎把試乘車開出營業所大門，心想等自己講完電話再開始沿路介紹車輛功能與試乘路線。',
             exp: '【服務展現 2】服務過程中應全神貫注不受其他事務干擾；若非緊急必要不中斷服務，即使緊急中斷亦須取得同意並於 2 分鐘內結束。'
           }
         ]
       },
       {
-        slot: 17, stage: 3, cat: 'spec12', ssiCode: '3-2 呼應需求規劃強化體驗路段', spiritId: 3, spiritTag: '精神三 / 展現3,4', carTag: 'VITARA / JIMNY 路線規劃',
+        slot: 17, stage: 3, drill: 'drill_spec', ssiCode: '3-2 呼應需求規劃強化體驗路段', spiritId: 3, spiritTag: '精神三 / 展現3,4', carTag: 'VITARA / SWIFT 路線規劃',
         variants: [
           {
             vid: 'S17-A', avatar: '⛰️', persona: '常跑山區露營試乘 VITARA 的{C}',
             context: '{C}之前提到假日露營常遇到顛簸碎石路與陡坡，你正在規劃試乘路線。',
             dialogue: '「這附近試乘路線有比較顛簸或不平的路面跟爬坡可以測試嗎？」',
-            gold: '「{C}，因為您常跑登山露營，會擔心顛簸路面與陡坡，我特別為您規劃了前方包含不平路面、爬坡與連續彎道的強化體驗路段！等一下您可以親自感受 ALLGRIP 四驅抓地力與底盤濾震表現！」',
-            warn: '「我們固定只能開前面筆直的省道繞一圈 5 分鐘，不能開爬坡跟顛簸路段喔。」',
-            trap: '「新車不要開顛簸路段啦，把避震器開壞了怎麼辦！」',
+            gold: '「{C}，因為您常跑登山露營，會擔心顛簸路面與陡坡，我特別為您規劃了前方包含不平路面、爬坡與連續彎道的強化體驗路段，讓您親自感受 ALLGRIP 與底盤濾震！」',
+            warn: '「{C}，因為營業所試乘車保險規範只能行駛前方筆直省道固定路線繞一圈約五分鐘，無法行駛爬坡或顛簸路面，不過這台底盤真的很穩您可以放心直接下訂！」',
+            trap: '「{C}，我們這台試乘車是剛領牌的全新車輛，如果刻意開去顛簸不平路面容易造成避震器與輪胎提早磨損，建議您在平坦柏油路上順順開感受冷氣跟音響就好！」',
             exp: '【SSI 3-2 呼應需求規劃強化體驗路段】必須呼應顧客先前提出的需求（如登山露營擔心顛簸路面），主動說明並規劃對應的顛簸、爬坡或轉彎強化體驗路段。'
           },
           {
             vid: 'S17-B', avatar: '🏙️', persona: '在市區窄巷試乘 SWIFT 的{C}',
             context: '{C}最在意市區狹窄巷弄迴轉與快速道路 ACC 跟車車道維持體驗。',
             dialogue: '「我平常最常在市區窄巷迴轉，週末偶爾走快速道路，等一下都能試到嗎？」',
-            gold: '「沒問題{C}！我已為您規劃雙重體驗路線：先帶您轉進前方安全寬度適中的迴轉道體驗 SWIFT 4.8 公尺超小迴轉半徑，接著銜接高架快速道路讓您親自測試 ACC 主動跟車與 LKA 車道維持置中！」',
-            warn: '「快速道路車太多很危險，我帶您在停車場繞兩圈體驗一下就好。」',
-            trap: '「ACC 跟 LKA 都大同小異不用試啦，等交車後你自己看說明書研究。」',
+            gold: '「沒問題{C}！我已為您規劃雙重體驗路線：先帶您轉進前方安全迴轉道體驗 SWIFT 4.8 公尺超小迴轉半徑，再銜接快速道路親自測試 ACC 主動跟車與 LKA 車道置中！」',
+            warn: '「沒問題{C}！等一下我帶您轉進前方迴轉道體驗 4.8 公尺超小迴轉半徑，不過因為快速道路車流量太大，為了安全起見今天只能在市區平面道路繞一圈體驗油門反應！」',
+            trap: '「{C}，其實 ACC 主動跟車跟 LKA 車道維持系統在市區或快速道路開起來感覺都大同小異，不需要特別開上高架橋測試，等交車後您自己看車主手冊操作就會了！」',
             exp: '【SSI 3-2 & SWIFT 規格】緊扣顧客重視的「窄巷迴轉（4.8m）」與「快速道路 ACC + LKA」規劃強化體驗路段，讓產品優勢眼見為憑。'
           }
         ]
       },
       {
-        slot: 18, stage: 3, cat: 'ssi10', ssiCode: '3-3 探詢體驗感受', spiritId: 3, spiritTag: '精神三 / 展現4', carTag: '動態展示即時提問',
+        slot: 18, stage: 3, drill: 'drill_nego', ssiCode: '3-3 探詢體驗感受', spiritId: 3, spiritTag: '精神三 / 展現4', carTag: '動態展示即時提問',
         variants: [
           {
             vid: 'S18-A', avatar: '🛣️', persona: '剛開過顛簸與爬坡路段的{C}',
             context: '試乘車剛通過一段不平顛簸路面與爬坡路段，你需要主動探詢{C}的駕駛感受。',
             dialogue: '（車輛剛平穩通過顛簸路面與上坡彎道，進入平順路段。）',
-            gold: '「{C}，剛經過顛簸路面、爬坡與轉彎的路段，您對底盤支撐性跟油門反應的感受如何呢？」',
-            warn: '全程安靜滑手機或看窗外風景，從頭到尾沒問{C}任何一句駕駛感受。',
-            trap: '直接替顧客下結論：「我們這台車是不是超好開、完全沒有缺點？」',
+            gold: '「{C}，剛經過顛簸路面、爬坡與轉彎的路段，您對底盤支撐性、濾震效果跟油門反應的感受如何呢？」眼神專注傾聽並準備記錄{C}的真實回饋。',
+            warn: '在副駕駛座保持安靜微笑陪同，心想不要打擾{C}專心開車的節奏，因此從出發到返回營業所全程都沒有主動開口詢問任何一段路況的駕駛感受。',
+            trap: '車輛剛過彎道便立刻幫顧客下結論說：「{C}，您看我們日本原裝進口的底盤是不是超級穩、完全不會晃動也沒有任何缺點？開過這台您一定不會想看別家了！」',
             exp: '【SSI 3-3 探詢體驗感受】經過顛簸路面、爬坡路段或轉彎路段後，必須主動以開放式問句探詢動態體驗項目感受（「剛經過……您的感受如何？」）。'
           },
           {
             vid: 'S18-B', avatar: '🔇', persona: '試乘純電 e VITARA 加速的{C}',
             context: '{C}剛在安全直線路段體驗了 e VITARA 的純電靜謐性與加速扭力。',
-            dialogue: '（{C}剛完成一段平順加速與過彎體驗。）',
-            gold: '「{C}，剛才體驗純電馬達起步加速與過彎穩定度時，您覺得車室隔音跟座椅包覆性的感受如何？」',
-            warn: '「你剛才油門踩太輕了啦，要踩到底才能感受到 128 kW 的馬力！」',
-            trap: '「開電動車都差不多這樣，你應該沒什麼特別問題吧？」',
+            dialogue: '（{C}剛完成一段平順加速與過彎體驗，神情專注握著方向盤。）',
+            gold: '「{C}，剛才體驗純電馬達起步加速與過彎穩定度時，您覺得車室隔音靜謐性、動力輸出跟座椅包覆性的感受如何？」以開放式提問引導顧客分享體驗。',
+            warn: '笑著對{C}說：「{C}，您剛才油門踩得太輕太保守了啦，這樣試不出這台純電車 128 kW 的真正實力，等一下紅綠燈起步您要直接大腳踩到底才過癮！」',
+            trap: '語氣平淡地說：「其實現在市面上的純電動車開起來加速跟隔音都差不多這樣，您開到現在應該沒有覺得哪裡不習慣或是有什麼特別的問題吧？」',
             exp: '【SSI 3-3 & 服務展現 4】主動探詢動態體驗項目感受，語氣溫和專注傾聽，避免批評駕駛方式或封閉式誘導。'
           }
         ]
       },
       {
-        slot: 19, stage: 3, cat: 'ssi10', ssiCode: '3-4 回應感受與規劃表回饋', spiritId: 3, spiritTag: '精神三 / 展現4,7', carTag: '購車規劃表試乘回饋',
+        slot: 19, stage: 3, drill: 'drill_nego', ssiCode: '3-4 回應感受與規劃表回饋', spiritId: 3, spiritTag: '精神三 / 展現4,7', carTag: '購車規劃表試乘回饋',
         variants: [
           {
             vid: 'S19-A', avatar: '🚙', persona: '反映高車身過彎微晃的{C}',
             context: '{C}表示越野休旅底盤很紮實，但因為車高較高，過彎時感覺有一點晃動感。',
             dialogue: '「剛過那個急彎時，感覺車身好像比我原本開的房車稍微晃動一點？」',
-            gold: '先肯定觀察並從專業結構回應：「{C}您感受得很敏銳！過彎晃動感主要來自休旅車較高的車高重心與長行程懸吊設計，但也正因這樣的底盤幾何與座椅支撐，才能在山路坑洞展現這麼優異的貼地與濾震性！回展間後我也會把您的回饋記錄在『購車規劃表』上！」',
-            warn: '直接反問顧客：「會晃嗎？我覺得還好啊，應該是您剛剛入彎速度太快了吧！」',
-            trap: '「休旅車每一台都會晃啦，不喜歡晃那你乾脆不要買休旅車。」',
+            gold: '「{C}您感受很敏銳！這主要來自休旅車較高的車高重心與長行程底盤懸吊設計，配合高支撐座椅才能兼顧山路濾震！回展間後我也會把回饋記錄在『購車規劃表』上！」',
+            warn: '「{C}，休旅車因為底盤本來就比房車高很多，所以過彎有側傾晃動感是非常正常的物理現象，開久了就會習慣，等一下回展間我直接幫您算最優惠的現金價格！」',
+            trap: '直接反問顧客：「會晃嗎？我坐在副駕駛座完全不覺得有晃動感耶，應該是{C}您剛剛入彎前的煞車踩得太晚、過彎速度太快才會覺得車身有點側傾吧！」',
             exp: '【SSI 3-4 & 服務展現 4、7】須從「底盤設計、車高、座椅設計」正面專業回應顧客感受（絕不反問或責怪駕駛），並利用規範文件「購車規劃表」進行試乘回饋。'
           },
           {
             vid: 'S19-B', avatar: '👍', persona: '稱讚試乘車過彎很穩的{C}',
             context: '{C}試乘結束停車後，稱讚這台車過彎與煞車比想像中穩健很多。',
             dialogue: '「這台車開起來比我想像中穩很多，過彎跟煞車都很線性好控制！」',
-            gold: '「謝謝{C}的肯定！這主要歸功於我們 TECT 高剛性車體與專屬調校的底盤懸吊設計，加上符合人體工學的座椅支撐性！現在我們進商談區，我把您剛才的試乘回饋記錄在『購車規劃表』上，為您進一步規劃！」',
-            warn: '「對啊我們車本來就很穩，那既然喜歡我們就直接簽約吧！」（未利用購車規劃表進行試乘回饋）',
-            trap: '「其實還好啦，比我們更貴的進口車更穩，只是預算不同而已。」',
+            gold: '「謝謝{C}肯定！這歸功於高剛性車體、專屬底盤懸吊調校與人體工學座椅支撐！現在我們進商談區，我把您剛才的試乘回饋記錄在『購車規劃表』上為您規劃！」',
+            warn: '「謝謝{C}肯定！這台車在歐洲跟日本評價本來就超級高，既然您試乘開起來這麼滿意，那我們現在直接走回商談桌拿出訂購單把車色跟交車日期確定下來吧！」',
+            trap: '「其實這台車表現算中規中矩啦，如果您預算再往上加個五十萬去買更高級的歐系進口休旅車會更穩更安靜，只是因為這台價格比較親民所以算很超值了！」',
             exp: '【SSI 3-4 & 服務展現 7】無論顧客回饋正面或提出疑問，皆須結合底盤、車高、座椅設計專業說明，並於「購車規劃表」上進行試乘回饋記錄。'
           }
         ]
@@ -1091,162 +1076,162 @@
 
       // ==================== 階段四：商談促進與異議處理 (Slot 20 ~ Slot 26) ====================
       {
-        slot: 20, stage: 4, cat: 'nego8', ssiCode: '4-1 書面資料與制式表單說明', spiritId: 4, spiritTag: '精神四 / 展現6,7', carTag: '購車規劃表 & 基本資料表',
+        slot: 20, stage: 4, drill: 'drill_nego', ssiCode: '4-1 書面資料與制式表單說明', spiritId: 4, spiritTag: '精神四 / 展現6,7', carTag: '購車規劃表 & 基本資料表',
         variants: [
           {
             vid: 'S20-A', avatar: '📑', persona: '試乘結束走回展間的{C}',
             context: '試乘結束返回展間，準備進入「商談促進」階段為{C}做完整購車規劃。',
             dialogue: '「試開完感覺很滿意！接下來我想了解一下具體的購買方案、配備跟保險大概要怎麼抓。」',
-            gold: '積極邀請並帶領{C}入座商談區，取出官方「型錄」、制式「購車規劃表」與「顧客資料表-基本資料」，逐項以書面資料為{C}清楚說明規格、購買方式與保險規劃。',
-            warn: '站在門口櫃檯旁直接拿計算機按一個總價給{C}看，沒帶入座也沒使用型錄與制式購車規劃表。',
-            trap: '隨手拿一張廣告傳單背面手寫幾個數字遞給{C}。',
+            gold: '積極邀請並帶領{C}入座商談區，取出官方「型錄」、制式「購車規劃表」與「顧客資料表-基本資料」，逐項以書面資料清楚說明規格、購買方式與保險規劃。',
+            warn: '站在門口接待櫃檯旁直接拿出計算機按出一個含保險總價給{C}看，並口頭報出貸款利率與優惠金額，沒有邀請顧客入座也沒有使用制式購車規劃表書面說明。',
+            trap: '為了展現阿莎力，隨手拿一張促銷活動傳單的空白背面，用原子筆手寫幾個車價與折讓數字遞給{C}說：「全套辦到好就是這個數字，我絕對不會多算您一毛錢！」',
             exp: '【SSI 4-1 & 服務展現 6、7】積極邀請入座後，必須使用官方「型錄」及制式「購車規劃表」（搭配「顧客資料表-基本資料」）進行系統化書面購買方式與保險規劃說明。'
           },
           {
             vid: 'S20-B', avatar: '📋', persona: '詢問為何要填寫基本資料表的{C}',
             context: '你在商談桌拿出「顧客資料表-基本資料」與「購車規劃表」準備為{C}做專屬試算。',
             dialogue: '「只是先估個價錢跟貸款，還需要填寫這份基本資料表嗎？」',
-            gold: '保持標準坐姿微笑說明：「{C}，填寫這份『顧客資料表-基本資料』能幫助我完整記錄您的用車需求與偏好，搭配這份制式『購車規劃表』與『型錄』，我就能為您精準計算專屬的稅金、分期與保險方案，讓您帶回去參考也一目了然！」',
-            warn: '「不填基本資料表我就沒辦法算價格給你，這是公司規定的。」',
-            trap: '「好吧那都不用寫了，我口頭隨便報個大概數字給你聽就好。」',
+            gold: '保持標準坐姿微笑說明：「{C}，填寫這份『顧客資料表-基本資料』能完整記錄您的用車偏好，搭配制式『購車規劃表』與『型錄』，能為您精準試算專屬方案！」',
+            warn: '語氣制式地回答：「{C}，因為公司規定每一位進到商談區的顧客都必須填寫基本資料表建檔，如果沒有填寫這份表格的話，主管就不會核准我印出正式報價單。」',
+            trap: '立刻把表格收起來說：「好吧既然{C}覺得麻煩那我們就全部不用填了，我也先不寫購車規劃表，我直接用口頭隨便報個大概的成交區間給您心裡有個底就好！」',
             exp: '【SSI 4-1 & 服務展現 7】正確使用並說明品牌規範文件（顧客資料表-基本資料、購車規劃表）與型錄，讓顧客感受到專屬書面規劃的專業價值。'
           }
         ]
       },
       {
-        slot: 21, stage: 4, cat: 'nego8', ssiCode: '4-2 規劃客製化購買方式', spiritId: 4, spiritTag: '精神四 / 展現3', carTag: '月付款與貸款期數諮詢',
+        slot: 21, stage: 4, drill: 'drill_nego', ssiCode: '4-2 規劃客製化購買方式', spiritId: 4, spiritTag: '精神四 / 展現3', carTag: '月付款與貸款期數諮詢',
         variants: [
           {
             vid: 'S21-A', avatar: '🧮', persona: '考慮辦理分期購車的{C}',
             context: '{C}在商談桌前表示想保留現金做理財，傾向以分期貸款方式購車。',
-            dialogue: '「我手頭想留一筆周轉金，所以這台車打算辦分期貸款。」',
-            gold: '「了解{C}！為了幫您量身打造最輕鬆的財務配置，請問您購車預計月付款大約會是在多少區間？預計貸款期數會需要多長呢？我立刻在『購車規劃表』上為您試算幾組方案！」',
-            warn: '「貸款統一都分 60 期利率最低，不用問直接幫你用 60 期算好寫在上面了。」',
-            trap: '「買車辦貸款要多付利息很划不來啦，你應該直接付現金比較省！」',
+            dialogue: '「我手頭想留一筆周轉金做投資理財，所以這台車打算辦分期貸款。」',
+            gold: '「了解{C}！為了幫您量身打造最輕鬆的財務配置，請問您購車預計月付款大約會是在多少區間？預計貸款期數會需要多長呢？我立刻在『購車規劃表』上試算！」',
+            warn: '「了解{C}！現在大家買車都是選我們專案的六十期低利率方案最划算，我不用再多問細節，直接幫您用六十期分期方案算好月付金額寫在購車規劃表上面給您看！」',
+            trap: '「{C}，其實現在買車辦分期貸款還要多付銀行一筆利息與動保設定費非常不划算啦，如果您手頭有現金的話，我真心建議您直接付現金一次結清比較省錢！」',
             exp: '【SSI 4-2 & 服務展現 3、4】依據顧客購車條件進行客製化付款諮詢，標準提問：「請問您購車預計月付款大約會是在？預計貸款期數會需要多長？」並杜絕否定顧客理財選擇。'
           },
           {
             vid: 'S21-B', avatar: '💳', persona: '猶豫頭期款要抓多少的{C}',
             context: '{C}希望每月還款不要超過 12,000 元，正在評估頭期款與期數搭配。',
             dialogue: '「我希望每個月車貸負擔盡量壓在 12,000 元左右，這樣頭期款跟期數怎麼搭比較好？」',
-            gold: '「沒問題{C}！依據您希望月付款約 12,000 元的條件，我為您在『購車規劃表』上列出 48 期與 60 期兩種頭期款試算組合，清楚標示每期金額與總利息差異，讓您輕鬆選出最無壓力的方案！」',
-            warn: '「你每個月只能付 12,000 元喔？那頭期款要拿很多出來才辦得過耶！」',
-            trap: '「不管月付多少，先簽約刷訂金我們之後再慢慢喬貸款就好。」',
+            gold: '「沒問題{C}！依據您希望月付款約 12,000 元的條件，我為您在『購車規劃表』上列出 48 期與 60 期兩種頭期款試算組合，清楚標示每期金額與總利息差異！」',
+            warn: '「{C}，如果您每個月只能負擔 12,000 元的車貸月付款，那頭期款可能要拿出一半以上的現金才辦得過喔，這樣對您手頭的資金周轉壓力會不會太大了一點？」',
+            trap: '「{C}，不管頭期款跟月付款要抓多少都沒關係，我們銀行配合度很高絕對都能貸得過，您今天先簽訂購單刷一萬元訂金卡位，貸款細節我們之後再慢慢喬就好！」',
             exp: '【SSI 4-2 規劃購買方式】緊扣顧客月付款與期數條件進行客製化書面諮詢試算，展現財務規劃專業度。'
           }
         ]
       },
       {
-        slot: 22, stage: 4, cat: 'nego8', ssiCode: '4-3 規劃客製化保險方案', spiritId: 4, spiritTag: '精神四 / 展現3', carTag: '依用車頻率與停放位置規劃',
+        slot: 22, stage: 4, drill: 'drill_nego', ssiCode: '4-3 規劃客製化保險方案', spiritId: 4, spiritTag: '精神四 / 展現3', carTag: '依用車頻率與停放位置規劃',
         variants: [
           {
             vid: 'S22-A', avatar: '🛡️', persona: '每天開車且停露天車位的{C}',
             context: '{C}平常用車頻率極高，且住家與公司都是露天戶外平面車位。',
             dialogue: '「我每天都要開車通勤，家裡跟公司都是露天戶外停車場，保險要怎麼保比較好？」',
-            gold: '「{C}，考量您每天用車頻率高，且愛車長時間停放在露天戶外位置，我建議以『乙式車體險』規劃為優先考量！因為新車停在戶外若不幸遇到不明車損、刮傷或自撞擦碰，乙式險都能提供完整理賠保障，讓您用車最安心！」',
-            warn: '「新車一律都要保甲式全險最安全，沒保甲式出事我們不負責喔。」',
-            trap: '「保費太貴了，我幫你保最陽春的強制險加第三人責任險就好，車體險不用保啦。」',
+            gold: '「{C}，考量您每天用車頻率高且愛車停放露天戶外位置，建議以『乙式車體險』規劃為優先考量！新車停戶外若遇不明車損或自撞擦碰都能完整理賠最安心！」',
+            warn: '「{C}，只要在我們營業所購買全新進口車，第一年規定一律都要投保最高等級的『甲式全險』才夠安全，如果沒有保甲式全險日後在外面發生擦撞我們無法協助！」',
+            trap: '「{C}，現在新車車體險保費都很貴很不划算，既然您是老手駕駛，我直接幫您規劃最陽春的強制險加上基本第三人責任險就好，車體損失險完全不需要浪費錢保！」',
             exp: '【SSI 4-3 & 服務展現 3】依據顧客「實際用車頻率」與「停放位置」進行客製化保險諮詢（高頻率用車與戶外停放優先建議乙式險種並清楚說明理由）。'
           },
           {
             vid: 'S22-B', avatar: '🏠', persona: '住家有室內專屬車庫的{C}',
             context: '{C}家裡有獨立室內車庫，主要假日載家人出遊，想了解車體險配置。',
             dialogue: '「我家有室內地下室平面車位，主要週末才載家人出去玩，保險該怎麼搭配？」',
-            gold: '「{C}，先向您確認平常用車頻率與停放位置後，雖然您有室內車位，但考量新車階段與假日載家人出遊的路況風險，第一年仍建議以『乙式車體險』搭配足額第三人與超額責任險為優先考量，並為您詳細說明各項理賠範圍！」',
-            warn: '不問用車頻率也不問停車環境，直接把公司最高價保險套餐塞進報價單。',
-            trap: '「你有室內車位根本不會撞到，連第三人責任險都不用保太多。」',
+            gold: '「{C}，確認您的用車頻率與室內停放位置後，考量新車階段與週末載家人出遊的路況風險，第一年仍建議以『乙式車體險』搭配足額第三人與超額責任險為優先！」',
+            warn: '完全不詢問{C}平時的用車頻率與停放位置環境，直接將公司利潤最高的整套豪華保險方案金額填入購車規劃表並告知：「所有新車都是統一照這個套餐投保！」',
+            trap: '「{C}，既然您家裡有獨立室內地下室車位又只有週末才偶爾開車出門，車子根本不可能被撞到，連第三人責任險跟超額險都不用保太多，保最低額度省錢就好！」',
             exp: '【SSI 4-3 規劃保險方案】先確認用車頻率與停放位置，再提供相關且具說服力的保險建議（優先建議乙式險並說明原因）。'
           }
         ]
       },
       {
-        slot: 23, stage: 4, cat: 'nego8', ssiCode: '服務展現 3 & 4 競品殺價異議處理', spiritId: 4, spiritTag: '精神四 / 展現3,4', carTag: '總持有成本與價值說服',
+        slot: 23, stage: 4, drill: 'drill_nego', ssiCode: '服務展現 3 & 4 競品殺價異議處理', spiritId: 4, spiritTag: '精神四 / 展現3,4', carTag: '總持有成本與價值說服',
         variants: [
           {
             vid: 'S23-A', avatar: '😤', persona: '拿國產競品大砍價施壓的{C}',
             context: '{C}雙手抱胸，拿著他牌國產休旅報價單要求你立刻再折五萬。',
             dialogue: '「隔壁國產同級車隨便問都折好幾萬，如果你今天不能再多折五萬，我現在就去跟別家簽約！」',
-            gold: '眼神專注且無負面反駁：「{C}，我完全理解您希望把預算花在刀口上！如果只看單次車價折讓確實別家數字大，但把『長期持有成本』算進來——像我們 1.2L/1.4L 低稅金級距、1 級油耗省下的油錢，加上日本/歐規原裝進口安全與高二手殘值，開五年下來反而更省！」',
-            warn: '反問調侃顧客：「我們是進口車本來就沒在跟國產車比折價的，別家折價多是因為車子賣不好吧！」',
-            trap: '慌張答應：「別走別走！我馬上進去跟經理跪求再折五萬，只要你今天簽約都好談！」',
+            gold: '眼神專注且無負面反駁：「{C}，完全理解您想把預算花在刀口上！若看長期持有成本，我們 1.2L/1.4L 低稅金、1 級油耗省下的油錢加上原裝進口安全，五年下來更省！」',
+            warn: '眼神專注反問顧客：「{C}，我們 SUZUKI 全車系都是日本與歐洲原裝進口車，本來就沒在跟國產車比折價的，別家國產車折價這麼多還不是因為車子賣不好才降價！」',
+            trap: '神情慌張連忙答應：「{C}您先別走別走！只要您今天願意當場簽約下訂，我馬上進去跟營業所經理跪求再幫您多折五萬現金，所有條件都好商量千萬別去別家買！」',
             exp: '【服務展現 3、4】不帶批評、質疑、調侃或反問，先同理肯定顧客精打細算，再緊扣顧客需求將焦點轉移至「低稅金＋一級油耗＋進口安全保值」的長期持有價值。'
           },
           {
-            vid: 'S23-B', avatar: '📊', persona: '嫌 JIMNY/SWIFT 排氣量馬力數字小的{C}',
+            vid: 'S23-B', avatar: '📊', persona: '嫌排氣量數字比他牌小的{C}',
             context: '{C}看規格表覺得 1.2L 或 1.4L 排氣量數字比他牌 1.8L/2.0L 小，擔心不夠力。',
             dialogue: '「別家都是 1.8 或 2.0 升引擎，你們這台才 1,197 c.c. 或 1,373 c.c.，會不會小馬拉大車？」',
-            gold: '「{C}，這正是我們引擎科技的強項！像 SWIFT 透過 945 公斤輕量化車身搭配 12V 輕油電，市區起步輕快又省下 1,200c.c. 以下稅金；而 1.4L BOOSTERJET 渦輪在 2,000 轉就爆發 23.97 kgm 扭力，相當於傳統 2.4L 自然進氣的推力，稅金卻省了兩級！」',
-            warn: '「會覺得沒力一定是你自己不敢踩油門啦，2.0 升老引擎才落伍呢！」',
-            trap: '「確實排氣量比較小所以爬坡會比較吃力一點，但便宜就好嘛。」',
+            gold: '「{C}，這是我們引擎強項！SWIFT 945 kg 輕量化配 12V 輕油電起步輕快又省 1,200c.c. 以下稅金；1.4L 渦輪更輸出 23.97 kgm 扭力，推力媲美 2.4L 卻省兩級稅金！」',
+            warn: '微笑調侃顧客：「{C}，會覺得小排氣量沒力一定是您以前開車不敢深踩油門啦！現在都什麼年代了，別家還在用 2.0 升老舊自然進氣引擎才真的落伍又耗油呢！」',
+            trap: '無奈點頭承認：「{C}，確實排氣量只有 1.2 升跟 1.4 升在滿載五人爬高山陡坡時會比 2.0 升吃力一點，不過買車就是一分錢一分貨，我們主打便宜省稅金就好嘛！」',
             exp: '【服務展現 3、4】提供與顧客疑慮高度相關的專業技術對比（車重馬力比、低轉高扭渦輪特性與稅金級距優勢），杜絕批評或負向語言。'
           }
         ]
       },
       {
-        slot: 24, stage: 4, cat: 'nego8', ssiCode: '4-4 & 4-5 服務確認釐清與邀約締結', spiritId: 4, spiritTag: '精神四 / 展現4', carTag: '自然締結與考量探詢',
+        slot: 24, stage: 4, drill: 'drill_nego', ssiCode: '4-4 & 4-5 服務確認釐清與邀約締結', spiritId: 4, spiritTag: '精神四 / 展現4', carTag: '自然締結與考量探詢',
         variants: [
           {
             vid: 'S24-A', avatar: '✍️', persona: '看完購車規劃表正在思考的{C}',
             context: '你已完成規格、付款與保險規劃說明，準備進行服務確認釐清與邀約締結。',
             dialogue: '（{C}看著手上的購車規劃表點了點頭，稍微停頓了一下還沒有立刻開口。）',
-            gold: '誠懇確認：「{C}，到目前是不是還有想了解或者其他考量的部分？如果您認為車款符合需求，購買規劃的條件也滿意，想邀請您進行訂單內容確認；若還有需要思考的地方，也歡迎跟我分享您目前考慮的因素或擔心的部分！」',
-            warn: '「都講這麼清楚了還有什麼好考慮的？現在不簽約明天漲價我沒辦法負責喔！」',
-            trap: '「好吧，看你這樣應該也只是來吹冷氣不會買，那我們今天就談到這裡。」',
+            gold: '「{C}，到目前是不是還有想了解或者其他考量的部分？若認為車款符合需求且購買規劃條件也滿意，想邀請您進行訂單內容確認；若還有考量也歡迎與我分享！」',
+            warn: '「{C}，所有規格跟分期金額我都講得這麼清楚了應該沒有問題吧？我們這個月的配額只剩最後一台，您現在不簽約明天恢復原價我真的沒辦法幫您保留喔！」',
+            trap: '「{C}，看您盯著購車規劃表這麼久都不說話，您今天應該也只是順便進來吹冷氣比價還沒有真正要買吧？沒關係那我們今天就先談到這裡，有決定再說！」',
             exp: '【SSI 4-4、4-5 & 服務展現 4】確認說明是否清楚（「到目前是不是還有想了解或者其他考量的部分？」），自然邀約締結；若未締結則溫和探詢考慮因素與擔心部分。'
           },
           {
             vid: 'S24-B', avatar: '🤔', persona: '說出「還想跟家人商量」的{C}',
             context: '你詢問還有無其他考量後，{C}表示車子與方案都滿意，但需要回家跟太太確認。',
             dialogue: '「方案都很清楚也很滿意，不過畢竟是一筆大開銷，我想回家跟太太討論一下再決定。」',
-            gold: '「完全理解{C}，買車是全家人的大事，跟太太一起討論最安心！除了跟太太確認外，目前在車款配備、月付條件或保險細節上，還有任何讓您擔心的部分需要我先幫您補充資料帶回去給太太看的嗎？」',
-            warn: '「買車自己決定就好了還要問太太喔？那你今天應該不會簽約了吧？」',
-            trap: '「你現在先刷一萬元訂金回去問太太，太太不同意我再退給你！」',
+            gold: '「完全理解{C}，買車是全家人的大事，跟太太討論最安心！除了跟太太確認外，目前在車款配備、月付條件或保險細節上，還有任何讓您擔心的部分需要補充嗎？」',
+            warn: '「{C}，買車自己開車的人決定就好了還要回家問太太喔？如果每件事都要回去問太太，那您今天過來試乘又算了這麼久的貸款方案應該也不會當場簽約了吧！」',
+            trap: '「{C}，既然您自己已經很滿意了，不如現在先刷一萬元訂金把配額卡下來，您直接拿訂購單回去給太太看更有說服力，萬一太太不同意我們下週再辦退訂就好！」',
             exp: '【SSI 4-4 & 服務展現 4】同理肯定顧客與家人商量的慎重態度，進一步貼心釐清是否需要補充書面說服素材，絕不調侃或強迫刷卡。'
           }
         ]
       },
       {
-        slot: 25, stage: 4, cat: 'nego8', ssiCode: '4-6 & 服務展現 9 確認可聯繫時段', spiritId: 5, spiritTag: '精神五 / 展現9', carTag: '約定聯繫與拒絕應對',
+        slot: 25, stage: 4, drill: 'drill_nego', ssiCode: '4-6 & 服務展現 9 確認可聯繫時段', spiritId: 5, spiritTag: '精神五 / 展現9', carTag: '約定聯繫與拒絕應對',
         variants: [
           {
             vid: 'S25-A', avatar: '📞', persona: '同意後續保持聯繫的{C}',
             context: '進入「後續維繫」步驟，你需要主動取得聯繫方式並確認方便聯繫時段。',
             dialogue: '「好，我今晚跟太太討論看看，這兩天再考慮一下。」',
-            gold: '「好的{C}，後續我們以電話或 LINE 的方式聯繫方便嗎？請教您比較方便接聽電話的時間會是？好的，那我就在這週六的下午三點到四點間與您聯繫，向您報告最新配額與解答疑問！」',
-            warn: '「好，那你們討論好隨時再打給我，我就先不主動打擾你們了。」',
-            trap: '沒有確認方便接聽時段，隔天起每天早中晚各打三通電話連環追問決定了沒。',
+            gold: '「好的{C}，後續我們以電話的方式聯繫方便嗎？請教您比較方便接聽電話的時間會是？好的，那我就在這週六的下午三點到四點間與您聯繫，解答任何疑問！」',
+            warn: '「好的{C}，既然您今晚要跟太太討論，那我就不主動打電話打擾你們了，等你們全家這幾天全部討論出結果之後，您再隨時打電話到營業所通知我就可以了！」',
+            trap: '沒有確認方便接聽時段便點頭說好，隔天起每天早上九點、中午十二點與晚上八點各打三通電話連環追蹤詢問{C}跟太太討論完決定要簽約了沒有。',
             exp: '【SSI 4-6 & 服務展現 9】主動取得聯繫方式及確認方便聯繫時間，並與顧客約定具體下次聯繫時間（準則例句：「在這週六的下午三點到四點間與您聯繫」）。'
           },
           {
             vid: 'S25-B', avatar: '🙅‍♂️', persona: '婉拒顧問主動打電話追蹤的{C}',
             context: '{C}表示平時上班開會很忙，不方便接聽推銷電話，有需要會自己聯繫你。',
             dialogue: '「我平常上班開會很忙不方便接電話，你不用特別打給我，我有決定會自己跟你聯絡。」',
-            gold: '立刻尊重並禮貌微笑回應標準話術：「完全沒問題{C}，絕不打擾您工作！有什麼不清楚的地方歡迎隨時聯繫我！」',
-            warn: '「不行啦，公司規定我們一定要回報追蹤紀錄，我週六下午還是打一下給你好了。」',
-            trap: '臉色一沉把報價單收回來：「那你如果不留聯繫方式，我們今天的報價就不算數喔！」',
+            gold: '立刻尊重並禮貌微笑回應標準話術：「完全沒問題{C}，絕不打擾您工作！有什麼不清楚的地方歡迎隨時聯繫我！」同時確保名片與聯繫資訊已交付清楚。',
+            warn: '微笑懇求顧客：「{C}，因為我們營業所主管每天都會稽核神秘客追蹤紀錄，所以我這週六下午三點還是簡單打一通電話向您禮貌問候一下，您有空再接沒關係！」',
+            trap: '臉色一沉把桌上的購車規劃表收回來：「{C}，如果您連方便聯繫的時間都不願意留給我們做售後追蹤，那我們今天算給您的所有優惠條件就沒辦法保留了喔！」',
             exp: '【服務展現 9｜確認可聯繫時段】若顧客拒絕主動聯繫，必須禮貌尊重並說出標準應對話術：「有什麼不清楚的地方歡迎隨時聯繫我」，展現高度專業風度。'
           }
         ]
       },
       {
-        slot: 26, stage: 4, cat: 'ssi10', ssiCode: '服務展現 10 提供可辨識個人資訊', spiritId: 5, spiritTag: '精神五 / 展現5,10', carTag: '制式規範個人名片',
+        slot: 26, stage: 4, drill: 'drill_greet', ssiCode: '服務展現 10 提供可辨識個人資訊', spiritId: 5, spiritTag: '精神五 / 展現5,10', carTag: '制式規範個人名片',
         variants: [
           {
             vid: 'S26-A', avatar: '📇', persona: '準備結束商談起身的{C}',
             context: '商談告一段落，你需要提供可辨識之個人資訊給{C}。',
             dialogue: '（{C}正在把型錄與購車規劃表收進手提袋中。）',
-            gold: '雙手遞上「制式規範之個人名片」（正面朝向{C}、不穿越正前方且保持 40 公分以上禮貌距離），微笑說：「{C}，這是我的個人名片，上面有我的手機與 LINE ID，隨時歡迎聯繫我！」',
-            warn: '在型錄角落隨手寫上自己的姓氏與手機號碼：「我名片剛好發完了，你直接看這張紙上的電話就好。」',
-            trap: '單手把名片隨意丟在商談桌上推過去。',
+            gold: '雙手遞上「制式規範之個人名片」（正面朝向{C}、不穿越正前方且保持四十公分以上禮貌距離），微笑說：「{C}，這是我的個人名片，歡迎隨時聯繫我！」',
+            warn: '拿出原子筆在型錄封面的空白角落工整寫上自己的姓氏與手機號碼遞給{C}：「不好意思我名片盒剛好放在樓上辦公室，您直接看這張型錄上的電話最清楚！」',
+            trap: '坐在商談椅上單手拿出一張個人名片，直接從商談桌中間滑推過去給{C}說：「這張是我的名片，上面有公司總機跟我的手機號碼，有決定要買再打給我。」',
             exp: '【服務展現 10 & 服務展現 5】必須提供「制式規範之個人名片」，且遞交過程保持雙手禮儀與 40 公分以上距離，絕不手寫便條紙替代。'
           },
           {
             vid: 'S26-B', avatar: '💼', persona: '核對型錄與顧問資訊的{C}',
             context: '{C}詢問如何快速找到你以及詢問後續試乘/訂車事宜。',
             dialogue: '「對了，如果我太太對車色或貸款還有問題，要怎麼直接找到你？」',
-            gold: '雙手奉上「制式規範之個人名片」並指著上方資訊說明：「{C}，這張是我的正式個人名片，裡面有我的全名、職稱、營業所地址與直撥專線，您跟太太有任何問題隨時聯繫我即可！」',
-            warn: '叫{C}自己上官網查營業所總機電話再轉分機找你。',
-            trap: '拿一張沒有印姓名職稱的空白優惠券給{C}。',
+            gold: '雙手奉上「制式規範之個人名片」並指著上方資訊說明：「{C}，這張是我的正式個人名片，上面有我的全名、職稱、營業所與直撥專線，有任何問題隨時聯繫我！」',
+            warn: '微笑說明：「{C}，您只要用手機搜尋我們 SUZUKI 台灣官方網站，點進全台據點查詢找到我們營業所的總機電話，撥通後請總機幫您轉接給小楊就可以了！」',
+            trap: '拿出一張沒有印任何顧問姓名與職稱的營業所週末賞車抽獎券遞給{C}：「您直接看這張宣傳單上面的地址過來找我就好，我在展間很容易認出來的！」',
             exp: '【服務展現 10｜提供可辨識之個人資訊】確保顧客離店前確實取得印有完整可辨識個人資訊的「制式規範之個人名片」。'
           }
         ]
@@ -1254,93 +1239,93 @@
 
       // ==================== 階段五：送客致意與售後維繫 (Slot 27 ~ Slot 30) ====================
       {
-        slot: 27, stage: 5, cat: 'ssi10', ssiCode: '5-1 表達感謝', spiritId: 5, spiritTag: '精神五 / 展現4', carTag: '誠摯感謝顧客到店',
+        slot: 27, stage: 5, drill: 'drill_nego', ssiCode: '5-1 表達感謝', spiritId: 5, spiritTag: '精神五 / 展現4', carTag: '誠摯感謝顧客到店',
         variants: [
           {
             vid: 'S27-A', avatar: '🙇‍♂️', persona: '起身準備離店的{C}',
             context: '{C}已收好資料起身準備離開商談區，進入「送客致意」第一步。',
             dialogue: '「今天謝謝你的詳細介紹，那我們就先離開囉！」',
-            gold: '立即起身維持標準站姿，眼神專注微笑鞠躬表達誠摯感謝：「非常感謝{C}今天撥冗蒞臨 SUZUKI 賞車體驗，能為您服務是我的榮幸！」',
-            warn: '坐在商談椅上點點頭說：「好，謝謝喔，慢走。」（未起身送客）',
-            trap: '嘆一口氣說：「好吧，今天沒成交真可惜，希望你下次真的會回來買。」',
+            gold: '立即起身維持標準站姿，眼神專注微笑鞠躬表達誠摯感謝：「非常感謝{C}今天撥冗蒞臨 SUZUKI 賞車體驗，能為您服務是我的榮幸，現在我為您送客！」',
+            warn: '坐在商談椅上微笑點頭揮手：「不客氣{C}，非常感謝您今天特地過來賞車，外面太陽很大您開車回去路上小心慢走喔，下次有經過歡迎再進來坐坐！」',
+            trap: '起身微微嘆了一口氣說：「好吧{C}，今天沒能幫您順利簽約真可惜，希望您回家跟家人討論後真的會回來找我買車，不要跑到別家營業所去下訂喔！」',
             exp: '【SSI 5-1 表達感謝】送客時銷售顧問必須主動起身，以正向積極且充滿熱忱的態度誠摯感謝顧客到店。'
           },
           {
             vid: 'S27-B', avatar: '👨‍👩‍👧‍👦', persona: '帶著全家準備離開的{C}',
             context: '{C}一家人準備起身離開展間。',
             dialogue: '「今天辛苦你忙進忙出帶我們試乘又算方案，謝謝你！」',
-            gold: '「{C}您太客氣了，非常感謝您與家人今天蒞臨 SUZUKI 賞車！這是我應該做的，我來送您們出去！」',
-            warn: '「不會啦，沒買沒關係，反正我今天也很閒。」',
-            trap: '揮揮手說：「不客氣，大門在前面你們自己推開出去就好。」',
+            gold: '「{C}您太客氣了，非常感謝您與家人今天蒞臨 SUZUKI 賞車！這是我應該做的，請讓我陪您們走到外面安全離場！」維持挺胸標準站姿展現十足熱忱。',
+            warn: '「{C}您太客氣了，不會啦！反正今天平日下午展間客人本來就比較少我也很閒，陪您們試乘算方案剛好打發時間，沒買真的完全沒關係您不要放在心上！」',
+            trap: '站在原地揮揮手說：「不客氣{C}，我們營業所玻璃大門在正前方三十公尺處，感應器很靈敏您們直接走過去門就會自動打開了，路上小心慢走！」',
             exp: '【SSI 5-1 & 精神評分五】以自信、專業且充滿熱忱的態度表達感謝，讓顧客在離店前留下深刻好感。'
           }
         ]
       },
       {
-        slot: 28, stage: 5, cat: 'ssi10', ssiCode: '5-2 物品提醒', spiritId: 5, spiritTag: '精神五 / 展現5', carTag: '資料裝袋與隨身物品確認',
+        slot: 28, stage: 5, drill: 'drill_nego', ssiCode: '5-2 物品提醒', spiritId: 5, spiritTag: '精神五 / 展現5', carTag: '資料裝袋與隨身物品確認',
         variants: [
           {
             vid: 'S28-A', avatar: '👜', persona: '準備轉身走向大門的{C}',
             context: '表達感謝後，你注意到商談桌上還放著{C}的太陽眼鏡與車鑰匙，以及剛剛算好的購車規劃表。',
             dialogue: '（{C}轉身準備往大門走，差點忘記桌上的太陽眼鏡與車鑰匙。）',
-            gold: '將官方「型錄」、「購車規劃表」與個人名片整齊裝入品牌提袋交給{C}，同時貼心巡視桌面與座椅提醒：「{C}，這是為您整理的完整購車資料，也請確認一下桌上的太陽眼鏡、車鑰匙與手機等隨身物品都帶齊了嗎？」',
-            warn: '只把型錄遞給{C}，沒檢查商談桌就帶{C}往門口走，結果太陽眼鏡遺留在桌上。',
-            trap: '把型錄跟報價單散亂地塞在{C}懷裡，完全沒提醒確認隨身物品。',
+            gold: '將「型錄」、「購車規劃表」與個人名片裝入品牌提袋交給{C}，同時巡視桌面提醒：「{C}，這是為您整理的購車資料，也請確認太陽眼鏡與車鑰匙都帶齊了嗎？」',
+            warn: '雙手將型錄與購車規劃表整齊裝進品牌提袋交給{C}後，便立即步行於側前方引導{C}走向展間大門口，完全沒有回頭巡視商談桌面與座椅是否遺留隨身物品。',
+            trap: '把型錄、購車規劃表與名片散亂地疊在一起直接塞進{C}懷裡，催促說：「資料全部都在這裡面了，我們趕快往大門口走吧，外面停車時間快到了！」',
             exp: '【SSI 5-2 物品提醒】必須完整提供產品購買相關資料，並貼心巡視桌面與座位，主動提醒顧客隨身攜帶物品（手機、鑰匙、雨傘、眼鏡等）。'
           },
           {
             vid: 'S28-B', avatar: '☂️', persona: '雨天前來賞車準備離店的{C}',
             context: '外面正下著毛毛雨，{C}剛進門時把長柄傘放在門口傘架裡。',
             dialogue: '（{C}拿著資料袋走到大門口，外面地面微濕。）',
-            gold: '雙手遞上裝有型錄與購車規劃表的提袋，並貼心從傘架取出{C}的雨傘提醒：「{C}，您的購買規劃資料都在袋子裡了，另外這是您剛進門放在傘架的雨傘，請確認隨身物品都帶齊囉！」',
-            warn: '只提醒手機與皮夾，完全忘記幫{C}留意進店時放在傘架的雨傘。',
-            trap: '「資料都給你了，沒忘記東西的話我就先回櫃檯忙囉。」',
+            gold: '雙手遞上裝有型錄與購車規劃表的提袋，並貼心從傘架取出{C}的雨傘提醒：「{C}，購車資料都在袋子裡了，另外這是您剛進門放的雨傘，請確認隨身物品帶齊囉！」',
+            warn: '雙手遞上資料提袋並貼心提醒{C}檢查手機與皮夾是否帶齊，卻完全忘記{C}剛進店時放在門口傘架裡的長柄雨傘，導致顧客走到外頭淋到毛毛雨才發現。',
+            trap: '把資料提袋交給{C}後便在門口停下腳步說：「{C}，所有購買資料都幫您放進袋子裡了，如果您自己檢查沒有忘記東西的話，我就先回櫃檯忙下一組客人囉！」',
             exp: '【SSI 5-2 物品提醒】從進店傘架到商談桌面，主動協助確認資料與所有隨身物品無遺漏，展現極致貼心服務。'
           }
         ]
       },
       {
-        slot: 29, stage: 5, cat: 'ssi10', ssiCode: '5-3 引導離場（公有道路標準）', spiritId: 5, spiritTag: '精神五 / 展現5', carTag: '離場定義：移動到公有道路',
+        slot: 29, stage: 5, drill: 'drill_nego', ssiCode: '5-3 引導離場（公有道路標準）', spiritId: 5, spiritTag: '精神五 / 展現5', carTag: '離場定義：移動到公有道路',
         variants: [
           {
             vid: 'S29-A', avatar: '🛣️', persona: '走向展間大門的{C}',
             context: '資料與隨身物品皆已確認，你要執行 SSI 5-3「引導離場」。',
             dialogue: '（{C}提著資料袋走向展間玻璃大門。）',
-            gold: '步行於{C}側前方協助開啟大門，並一路陪同引導{C}安全跨出營業所範圍、明確移動到「公有道路」（或協助指揮安全駛出車道匯入公有道路）後，才微笑行禮目送離開！',
-            warn: '幫{C}推開展間玻璃大門說聲謝謝光臨後，隨即在門口轉身走回展示區。',
-            trap: '站在接待櫃檯遙控按開自動門，沒有陪同走到門口也沒引導離場。',
+            gold: '步行於{C}側前方協助開啟大門，並一路陪同引導{C}安全跨出營業所範圍、明確移動到「公有道路」（或協助指揮安全匯入公有道路）後，才微笑行禮目送離開！',
+            warn: '步行於{C}側前方貼心幫忙推開展間玻璃大門，站在玻璃門檻處微笑鞠躬說聲謝謝光臨慢走後，隨即轉身走回展間展示區整理剛才使用過的商談桌面。',
+            trap: '站在接待櫃檯後方遙控按下自動門開關按鈕，遠遠對著正在往門口走的{C}點頭揮手說再見，沒有陪同走到大門口也沒有引導顧客安全移動到公有道路。',
             exp: '【SSI 5-3 引導離場】協助開啟大門並引導離場。🚨 SSI 明確定義離場標準為：「協助顧客明確移動到公有道路」，僅送到展間大門口即轉身會被神秘客扣分！'
           },
           {
             vid: 'S29-B', avatar: '🚘', persona: '準備開車駛離營業所停車格的{C}',
             context: '{C}坐上自己的車準備從營業所停車場倒車駛出到馬路上。',
             dialogue: '（{C}已發動車輛準備從營業所停車場開出去。）',
-            gold: '陪同走到車道出口並留意左右來車安全，以標準手勢引導{C}安全駛離營業所範圍、明確匯入「公有道路」後，才向車內的{C}微笑鞠躬目送！',
-            warn: '看到{C}坐上駕駛座關上車門後，就立刻轉身小跑步回展間吹冷氣。',
-            trap: '站在原地滑手機，完全沒幫忙留意馬路來車安全。',
+            gold: '陪同走到車道出口並留意左右來車安全，以標準手勢引導{C}安全駛離營業所範圍、明確匯入「公有道路」後，才向車內的{C}微笑鞠躬目送直到車輛駛離！',
+            warn: '陪同{C}走到營業所停車場愛車旁，貼心幫忙拉開駕駛座車門並目送{C}坐進車內關上車門後，便微笑點頭轉身走回展間吹冷氣，沒有協助引導駛出車道。',
+            trap: '站在展間屋簷下低頭滑手機回覆訊息，讓{C}自己在沒有人指揮左右來車視線死角的情況下，慢慢倒車駛出營業所停車場車道匯入外面車水馬龍的大馬路。',
             exp: '【SSI 5-3 引導離場】不論步行或駕車離場，皆須引導並協助顧客安全明確移動到「公有道路」後方可結束送客流程。'
           }
         ]
       },
       {
-        slot: 30, stage: 5, cat: 'ssi10', ssiCode: '5-4 後續致謝（24小時內時效）', spiritId: 5, spiritTag: '精神五 / 展現9,10', carTag: '離店後黃金關懷',
+        slot: 30, stage: 5, drill: 'drill_nego', ssiCode: '5-4 後續致謝（24小時內時效）', spiritId: 5, spiritTag: '精神五 / 展現9,10', carTag: '離店後黃金關懷',
         variants: [
           {
             vid: 'S30-A', avatar: '📱', persona: '今日剛離店的神秘客{C}',
             context: '{C}已順利離開營業所，最後一關檢核 SSI 5-4「後續致謝」的標準做法。',
             dialogue: '（請問：顧客離開展間後，銷售顧問必須在多久時間內完成通話或訊息致謝，才能拿到 SSI 5-4 滿分？）',
-            gold: '必須在顧客離店後的「24 小時內」，主動以通話或訊息向{C}表達誠摯到店致謝，並附上今日賞車重點資料方便與家人討論！',
-            warn: '等週末有空時（約 3～4 天後）再傳一則群發促銷廣告貼圖給{C}即可。',
-            trap: '等下個月月底業績結算差一台時，再打電話問{C}決定要買了沒。',
+            gold: '必須在顧客離店後的「二十四小時內」，主動以通話或訊息向{C}表達誠摯到店致謝，並附上今日賞車重點資料方便與家人討論，將熱忱服務延續至店外！',
+            warn: '為了避免太快聯繫讓顧客感到推銷壓力，先耐心等待約三天至週末假日（超過七十二小時後），再發送一則週末賞車促銷活動圖卡向顧客表達感謝到店。',
+            trap: '先將顧客資料歸檔在客戶名單中，等到下個月月底營業所業績結算還差最後一台達標時，再主動打電話向{C}表達感謝到店並詢問決定好要簽約了沒有。',
             exp: '【SSI 5-4 後續致謝】準則明確規範：必須於顧客離店後「24 小時內」與顧客通話或訊息致謝，將熱忱服務態度延續至展間之外，完美達成五大核心精神評分！'
           },
           {
             vid: 'S30-B', avatar: '💬', persona: '離店後當晚收到關懷訊息的{C}',
             context: '距離{C}今天下午離店過了 4 小時（在 24 小時內），你準備發送致謝訊息。',
             dialogue: '（請問下列哪一則在「24 小時內」發送的致謝訊息最符合 SSI 5-4 與精神評分五？）',
-            gold: '「{C}您好，我是今天為您服務的 SUZUKI 銷售顧問楊志弘（小楊），非常感謝您今日撥冗蒞臨賞車！附上今天為您整理的車型重點與購車規劃摘要，方便您與家人討論，若有任何疑問隨時歡迎聯繫我！」',
-            warn: '只傳一張網路下載的「早安認同請分享」長輩圖，沒署名也沒感謝到店。',
-            trap: '傳訊息施壓：「{C}，我們優惠只剩今天晚上十二點，不趕快匯訂金明天就漲價囉！」',
+            gold: '「{C}您好，我是今天為您服務的 SUZUKI 顧問楊志弘（小楊），非常感謝您今日蒞臨賞車！附上今日車型重點與購車規劃摘要方便與家人討論，隨時歡迎聯繫我！」',
+            warn: '「{C}您好，祝您有個美好的夜晚！感謝您今天來到我們營業所參觀，這張是網路上很紅的週末愉快祝福圖片分享給您，希望您週末假期順心愉快一切順利！」',
+            trap: '「{C}您好，我是今天幫您報價的銷售顧問，提醒您我們本月的特殊折讓額度只保留到今天晚上十二點整，如果您今晚不先匯款一萬元訂金明天就會恢復原價喔！」',
             exp: '【SSI 5-4 & 精神評分五】在離店後「24 小時內」以有溫度、具個人辨識度且緊扣顧客需求的通話或訊息誠摯致謝，為整趟神秘客體驗畫下滿分句點！'
           }
         ]
@@ -1351,8 +1336,8 @@
        5. 遊戲核心狀態、本地儲存（防重複變體 + 排行榜）與 33.0 秒計時器
        ========================================================================== */
     const QUESTION_TIME_LIMIT = 33.0;
-    const SEEN_VARIANTS_KEY = 'suzuki_ssi_seen_variants_v3';
-    const LEADERBOARD_KEY = 'suzuki_ssi_leaderboard_v3';
+    const SEEN_VARIANTS_KEY = 'suzuki_ssi_seen_variants_v4';
+    const LEADERBOARD_KEY = 'suzuki_ssi_leaderboard_v4';
 
     function getTotalVariantCount() {
       return QUESTION_SLOTS.reduce((sum, s) => sum + s.variants.length, 0);
@@ -1503,12 +1488,11 @@
             playSound('tick');
           }
         } else {
-          // 倒數 0.0s 自動超時處理
           stopQuestionTimer();
           num.textContent = '0.0s';
           handleQuestionTimeout();
         }
-      }, 50);
+      }, 100);
     }
 
     /* ==========================================================================
@@ -1518,14 +1502,12 @@
       const unseen = slotObj.variants.filter(v => !seenList.includes(v.vid));
       const pool = unseen.length > 0 ? unseen : slotObj.variants;
       const chosen = pool[Math.floor(Math.random() * pool.length)];
-
-      // 動態套用不同客戶姓氏稱謂
       const profile = CUSTOMER_PROFILES[Math.floor(Math.random() * CUSTOMER_PROFILES.length)];
 
       return {
         slot: slotObj.slot,
         stage: slotObj.stage,
-        cat: slotObj.cat,
+        drill: slotObj.drill,
         ssiCode: slotObj.ssiCode,
         spiritId: slotObj.spiritId,
         spiritTag: slotObj.spiritTag,
@@ -1555,19 +1537,11 @@
 
       let targetSlots = [];
       if (mode === 'full30') {
-        // 完整 30 題依序走完 Slot 1 ~ Slot 30
         targetSlots = [...QUESTION_SLOTS];
-      } else if (mode === 'quick10') {
-        // 10 題早會極速抽考：涵蓋五大階段與六大車系
-        const s1 = shuffle(QUESTION_SLOTS.filter(s => s.stage === 1 && !s.isSlotOne)).slice(0, 1);
-        const s2 = shuffle(QUESTION_SLOTS.filter(s => s.stage === 2)).slice(0, 4);
-        const s3 = shuffle(QUESTION_SLOTS.filter(s => s.stage === 3)).slice(0, 2);
-        const s4 = shuffle(QUESTION_SLOTS.filter(s => s.stage === 4)).slice(0, 1);
-        const s5 = shuffle(QUESTION_SLOTS.filter(s => s.stage === 5)).slice(0, 1);
-        targetSlots = [QUESTION_SLOTS[0], ...s1, ...s2, ...s3, ...s4, ...s5];
       } else {
-        // 三大專項特訓
-        targetSlots = QUESTION_SLOTS.filter(s => s.cat === mode);
+        // 單一模組專項弱點特訓（8題）
+        const pool = QUESTION_SLOTS.filter(s => s.drill === mode);
+        targetSlots = shuffle(pool).slice(0, 8).sort((a, b) => a.slot - b.slot);
       }
 
       const builtQuestions = targetSlots.map(slot => pickVariantForSlot(slot, seenList));
@@ -1725,7 +1699,6 @@
         effectiveStatus = 'timeout';
         playSound('trap');
       } else if (isOverFiveSecOnSlotOne) {
-        // 第1題超過 5.0 秒依據 SSI 1-1 準則不給分
         rawGain = 0;
         heartDelta = -1;
         effectiveStatus = 'over5s';
@@ -1758,7 +1731,6 @@
 
       renderHUD(q.spiritId);
 
-      // 標示各選項樣式
       document.querySelectorAll('.opt-btn').forEach(b => {
         b.disabled = true;
         const t = b.getAttribute('data-tier');
@@ -1832,17 +1804,79 @@
     }
 
     /* ==========================================================================
-       9. 結算成績單、LINE 群組戰報與單機版 HTML 下載
+       9. 結算成績單、逐題覆盤篩選、LINE 戰報與單機版 HTML 下載
        ========================================================================== */
+    let currentReviewFilter = 'missed';
+
     function getModeLabel(mode) {
       const map = {
-        full30: '完整 SSI 神秘客實戰考核 (30題)',
-        quick10: '早會極速隨機抽考 (10題)',
-        spec12: '專項特訓：全車系規配精準考 (12題)',
-        ssi10: '專項特訓：SSI 禮儀流程考 (10題)',
-        nego8: '專項特訓：商談保險異議考 (8題)'
+        full30: '30-題完整實戰考核 (33.0秒限時)',
+        drill_greet: '專項弱點特訓：迎賓與禮儀規範 (8題)',
+        drill_spec: '專項弱點特訓：全車系規配情境話術 (8題)',
+        drill_nego: '專項弱點特訓：試乘商談與送客 (8題)'
       };
       return map[mode] || 'SSI 實戰考核';
+    }
+
+    function setReviewFilter(filterType) {
+      currentReviewFilter = filterType;
+      const missedBtn = document.getElementById('filterMissedBtn');
+      const allBtn = document.getElementById('filterAllBtn');
+      if (filterType === 'missed') {
+        missedBtn.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-[#003366] text-white';
+        allBtn.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-slate-200 text-slate-700';
+      } else {
+        allBtn.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-[#003366] text-white';
+        missedBtn.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-slate-200 text-slate-700';
+      }
+      renderReviewList();
+    }
+
+    function renderReviewList() {
+      const reviewEl = document.getElementById('resReviewList');
+      const items = currentReviewFilter === 'missed'
+        ? gameState.history.filter(h => h.status !== 'gold')
+        : gameState.history;
+
+      if (items.length === 0) {
+        reviewEl.innerHTML = `
+          <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-center">
+            <div class="text-2xl">🌟</div>
+            <div class="font-black text-emerald-900 text-sm mt-1">本回合所有題目皆為金牌標準話術且零超時！</div>
+            <div class="text-xs text-emerald-700 mt-0.5">點擊「查看全部題目」或「再戰新變體」挑戰其他客戶情境！</div>
+          </div>
+        `;
+        return;
+      }
+
+      reviewEl.innerHTML = items.map(m => {
+        let tag = '✅ 金牌話術 (' + m.elapsedSec + 's)';
+        let tagColor = 'text-emerald-700';
+        if (m.status === 'timeout') { tag = '⏱️ 33秒超時未答'; tagColor = 'text-rose-700'; }
+        else if (m.status === 'over5s') { tag = `🚨 超過5秒迎賓線 (${m.elapsedSec}s)`; tagColor = 'text-rose-700'; }
+        else if (m.status === 'warn') { tag = `⚠️ 常見誤區 (${m.elapsedSec}s)`; tagColor = 'text-amber-700'; }
+        else if (m.status === 'trap') { tag = `❌ 成交地雷 (${m.elapsedSec}s)`; tagColor = 'text-rose-700'; }
+
+        return `
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-xs space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-1">
+              <strong class="text-[#003366]">[Slot ${m.question.slot} / ${m.question.vid}] ${m.question.ssiCode}・${m.question.carTag}</strong>
+              <span class="font-extrabold ${tagColor}">${tag}</span>
+            </div>
+            ${m.status !== 'gold' ? `
+              <div class="bg-rose-50 text-rose-900 px-2.5 py-1.5 rounded-lg">
+                <strong>✘ 您的應對：</strong>${m.selectedText}
+              </div>
+            ` : ''}
+            <div class="bg-emerald-50 text-emerald-900 px-2.5 py-1.5 rounded-lg">
+              <strong>✔ 金牌話術：</strong>${m.goldText}
+            </div>
+            <div class="text-slate-600 leading-relaxed">
+              <strong>教練解析：</strong>${m.question.explanation}
+            </div>
+          </div>
+        `;
+      }).join('');
     }
 
     function showResults() {
@@ -1857,7 +1891,7 @@
       if (score >= 90 && hearts >= 4) {
         medal = '🏆';
         rank = '【SUZUKI 全能王牌銷售顧問】';
-        comment = '太驚人了！在 33 秒限時實戰下，無論是 5 秒黃金迎賓、六大車系生活情境話術或送客至公有道路皆精準到位，具備全國 SSI 神秘客滿分標竿實力！';
+        comment = '太驚人了！在 33 秒限時與等長選項考驗下，無論是 5 秒黃金迎賓、六大車系生活情境話術或送客至公有道路皆精準到位，具備全國 SSI 神秘客滿分標竿實力！';
       } else if (score >= 75 && hearts >= 3) {
         medal = '🥈';
         rank = '【展間主力銷售達人】';
@@ -1875,7 +1909,6 @@
       document.getElementById('resHearts').textContent = renderHeartsString(hearts);
       document.getElementById('resComment').textContent = comment;
 
-      // 五大核心精神達成度
       document.getElementById('resSpiritBreakdown').innerHTML = CORE_SPIRITS.map((sp, idx) => {
         const earned = gameState.spiritEarned[idx];
         const max = gameState.spiritMax[idx];
@@ -1893,45 +1926,9 @@
         `;
       }).join('');
 
-      // 覆盤清單
       const mistakes = gameState.history.filter(h => h.status !== 'gold');
       document.getElementById('resMistakeCount').textContent = `${mistakes.length} 項待加強`;
-      const reviewEl = document.getElementById('resReviewList');
-
-      if (mistakes.length === 0) {
-        reviewEl.innerHTML = `
-          <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-center">
-            <div class="text-2xl">🌟</div>
-            <div class="font-black text-emerald-900 text-sm mt-1">30/30 全數題目皆為金牌標準話術且零超時！</div>
-            <div class="text-xs text-emerald-700 mt-0.5">點擊「再戰新變體」可體驗其他客戶情境組合！</div>
-          </div>
-        `;
-      } else {
-        reviewEl.innerHTML = mistakes.map(m => {
-          let tag = '❌ 成交地雷';
-          if (m.status === 'timeout') tag = '⏱️ 33秒超時未答';
-          else if (m.status === 'over5s') tag = `🚨 超過5秒迎賓線 (${m.elapsedSec}s)`;
-          else if (m.status === 'warn') tag = `⚠️ 常見誤區 (${m.elapsedSec}s)`;
-
-          return `
-            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-xs space-y-1.5">
-              <div class="flex flex-wrap items-center justify-between gap-1">
-                <strong class="text-[#003366]">[Slot ${m.question.slot} / ${m.question.vid}] ${m.question.ssiCode}・${m.question.carTag}</strong>
-                <span class="font-extrabold text-rose-700">${tag}</span>
-              </div>
-              <div class="bg-rose-50 text-rose-900 px-2.5 py-1.5 rounded-lg">
-                <strong>✘ 您的應對：</strong>${m.selectedText}
-              </div>
-              <div class="bg-emerald-50 text-emerald-900 px-2.5 py-1.5 rounded-lg">
-                <strong>✔ 金牌話術：</strong>${m.goldText}
-              </div>
-              <div class="text-slate-600 leading-relaxed">
-                <strong>教練解析：</strong>${m.question.explanation}
-              </div>
-            </div>
-          `;
-        }).join('');
-      }
+      setReviewFilter('missed');
 
       saveToLeaderboard({
         name: gameState.playerName,
@@ -1976,7 +1973,7 @@
       ta.select();
       try {
         document.execCommand('copy');
-        showToast('📋 LINE 群組戰報已複製！');
+        showToast('📋 LINE 戰報已複製！');
       } catch (e) {
         showToast('⚠️ 複製失敗，請手動截圖分享');
       }
@@ -1990,7 +1987,7 @@
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = 'SUZUKI_SSI_30題實戰訓練模擬器.html';
+        a.download = 'SUZUKI_SSI_30題實戰模擬器.html';
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
@@ -2002,7 +1999,7 @@
     }
 
     /* ==========================================================================
-       10. 本機戰績榜 & 雙知識庫彈窗 (SSI 寶典 / 6 大車系規配)
+       10. 本機戰績榜 & 側滑知識庫抽屜 (Slide-Over Drawer)
        ========================================================================== */
     function getLeaderboard() {
       try {
@@ -2024,7 +2021,7 @@
     function clearLeaderboard() {
       try {
         localStorage.removeItem(LEADERBOARD_KEY);
-        openModal('rank');
+        openDrawer('rank');
         showToast('🗑️ 本機戰績榜已清除');
       } catch (e) {}
     }
@@ -2032,14 +2029,14 @@
     let activeSsiSubTab = 'flow';
     let activeSpecCarId = VEHICLE_SPECS[0].id;
 
-    function openModal(type) {
-      const backdrop = document.getElementById('modalBackdrop');
-      const titleEl = document.getElementById('modalTitle');
-      const tabsEl = document.getElementById('modalTabs');
-      const bodyEl = document.getElementById('modalBody');
+    function openDrawer(type) {
+      const backdrop = document.getElementById('drawerBackdrop');
+      const titleEl = document.getElementById('drawerTitle');
+      const tabsEl = document.getElementById('drawerTabs');
+      const bodyEl = document.getElementById('drawerBody');
 
       if (type === 'ssi') {
-        titleEl.textContent = '📋 SUZUKI SSI 神秘客檢核標準寶典';
+        titleEl.textContent = '📋 SUZUKI SSI 神秘客檢核寶典';
         tabsEl.classList.remove('hidden');
         tabsEl.innerHTML = `
           <button onclick="switchSsiTab('flow')" class="px-3 py-2 text-xs font-extrabold rounded-t-lg border border-b-0 whitespace-nowrap ${activeSsiSubTab === 'flow' ? 'bg-white text-[#003366] border-slate-300' : 'text-slate-500 border-transparent'}">1-1～5-4 標準流程</button>
@@ -2076,7 +2073,7 @@
           `;
         }
       } else if (type === 'spec') {
-        titleEl.textContent = '🚗 SUZUKI 台灣現行 6 大車型規配速查卡';
+        titleEl.textContent = '🚗 6大車型規配速查卡';
         tabsEl.classList.remove('hidden');
         tabsEl.innerHTML = VEHICLE_SPECS.map(v => `
           <button onclick="switchSpecTab('${v.id}')" class="px-3 py-2 text-xs font-extrabold rounded-t-lg border border-b-0 whitespace-nowrap ${activeSpecCarId === v.id ? 'bg-white text-[#003366] border-slate-300' : 'text-slate-500 border-transparent'}">${v.name}</button>
@@ -2134,21 +2131,21 @@
 
     function switchSsiTab(tab) {
       activeSsiSubTab = tab;
-      openModal('ssi');
+      openDrawer('ssi');
     }
 
     function switchSpecTab(carId) {
       activeSpecCarId = carId;
-      openModal('spec');
+      openDrawer('spec');
     }
 
-    function closeModal() {
-      document.getElementById('modalBackdrop').classList.add('hidden');
+    function closeDrawer() {
+      document.getElementById('drawerBackdrop').classList.add('hidden');
     }
 
-    function handleBackdropClick(e) {
-      if (e.target.id === 'modalBackdrop') {
-        closeModal();
+    function handleDrawerBackdrop(e) {
+      if (e.target.id === 'drawerBackdrop') {
+        closeDrawer();
       }
     }
 
@@ -2165,7 +2162,6 @@
       }, 2400);
     }
 
-    // 初始化首頁題庫解鎖進度
     window.addEventListener('DOMContentLoaded', () => {
       updateUnlockBadge();
     });
